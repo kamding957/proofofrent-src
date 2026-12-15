@@ -1,0 +1,158 @@
+{
+  "site": {
+    "id": "s_4z4u4i22375a5c",
+    "domain": "proofofrent.com",
+    "name": "Proof of Rent",
+    "type": "工具站",
+    "locale": "en",
+    "status": "live",
+    "settings": {
+      "stealth": "strict",
+      "stealth_key": "85db8b5e0d75841212bd1a0f",
+      "icon": {
+        "svg": "/_a/icon.fd8e3f5487.svg",
+        "png512": "/_a/icon-512.453b0891cf.png",
+        "png192": "/_a/icon-192.ca4cffeb2d.png",
+        "png96": "/_a/icon-96.37a5bd42e8.png",
+        "apple": "/_a/icon-180.dd51c3e884.png",
+        "ico": "/_a/icon-48.dfe8957e35.png",
+        "favicon_ico": "/_a/favicon.d469e8886d.ico"
+      },
+      "share_image": {
+        "url": "/_a/share.9490dd75b8.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Proof of Rent — a free rent receipt generator: fill in, print and sign in your browser."
+      },
+      "pvuv_site": "WJ9sFDaU",
+      "pvuv_ingest_token": "（已配置）",
+      "stealth_since": 1797254963411,
+      "pvuv_proxy_ok": 1797254964313
+    },
+    "brief": "目标关键词：rent receipt（美国月均 9,900，KD 20.4）、receipt generator（6,600）、rent receipt template（5,400）、rental application form。搜索的人要什么：房东、租客、物业方要一张能打印、能签字、能发给对方的租金收据或付款证明，免注册、手机上填完立刻下载 PDF。定位：真实业务的租赁文书工具，不碰 fake receipt、不做仿冒商户小票。设计方向：像一份干净的法律文书表单，纸张感、克制、可信，首屏就是生成器。",
+    "published_version": 1,
+    "live_version": 1,
+    "created_at": 1797253279885,
+    "updated_at": 1797254967634,
+    "deleted_at": 0
+  },
+  "domain": {
+    "ready": true,
+    "note": "proofofrent.com 已绑到这个引擎，访客能打开。",
+    "registrar": "Spaceship, Inc."
+  },
+  "open_issues": {
+    "count": 0
+  },
+  "crawler_hints": {
+    "confirmed": false,
+    "text": "Crawler Hints：未确认（可选；Cloudflare 的 API 文档里没有这个开关，引擎查不到；想开就按上线清单 crawler_hints 那一项去 Cloudflare 打开）"
+  },
+  "theme": [
+    {
+      "path": "layout.html",
+      "bytes": 1955,
+      "updated_at": 1797268213551
+    },
+    {
+      "path": "page.html",
+      "bytes": 1067,
+      "updated_at": 1797253328758
+    },
+    {
+      "path": "receipt-page.html",
+      "bytes": 1536,
+      "updated_at": 1797265323018
+    },
+    {
+      "path": "rent-receipt-templates.html",
+      "bytes": 1982,
+      "updated_at": 1797265331329
+    },
+    {
+      "path": "script.js",
+      "bytes": 233,
+      "updated_at": 1797253522446
+    },
+    {
+      "path": "style.css",
+      "bytes": 15137,
+      "updated_at": 1797268382626
+    },
+    {
+      "path": "tool-generic.html",
+      "bytes": 1614,
+      "updated_at": 1797253522350
+    },
+    {
+      "path": "tool.html",
+      "bytes": 2970,
+      "updated_at": 1797265338979
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "kind": "tool",
+      "title": "Rent Receipt Generator – Free, Printable, No Sign-Up",
+      "status": "ready",
+      "template": "tool.html"
+    },
+    {
+      "path": "/landlord-rent-receipt",
+      "kind": "tool",
+      "title": "Landlord Rent Receipt – Free Printable Proof of Rent Paid",
+      "status": "ready",
+      "template": "receipt-page.html"
+    },
+    {
+      "path": "/printable-rent-receipt",
+      "kind": "tool",
+      "title": "Printable Rent Receipt – Free Blank & Simple Form to Print",
+      "status": "ready",
+      "template": "receipt-page.html"
+    },
+    {
+      "path": "/privacy",
+      "kind": "legal",
+      "title": "Privacy Policy – Nothing You Type Leaves Your Browser",
+      "status": "ready",
+      "template": "page.html"
+    },
+    {
+      "path": "/proof-of-rent-payment",
+      "kind": "tool",
+      "title": "Proof of Rent Payment – Free Printable Receipt and Letter",
+      "status": "ready",
+      "template": "tool.html"
+    },
+    {
+      "path": "/receipt-generator",
+      "kind": "tool",
+      "title": "Receipt Generator – Free Printable Receipt Maker, No Login",
+      "status": "ready",
+      "template": "tool-generic.html"
+    },
+    {
+      "path": "/rent-receipt-template",
+      "kind": "page",
+      "title": "Rent Receipt Template – Free Printable Blank Form",
+      "status": "ready",
+      "template": "rent-receipt-templates.html"
+    },
+    {
+      "path": "/rental-application-form",
+      "kind": "page",
+      "title": "Rental Application Form – Free Printable Template",
+      "status": "ready",
+      "template": "page.html"
+    },
+    {
+      "path": "/terms",
+      "kind": "legal",
+      "title": "Terms of Use – Real Rent Payments Only",
+      "status": "ready",
+      "template": "page.html"
+    }
+  ]
+}

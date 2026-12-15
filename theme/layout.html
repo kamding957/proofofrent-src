@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="{{ page.locale }}">
+<head>
+{{@head}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the generator</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">{{ site.name }}</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/receipt-generator">Receipt generator</a>
+      <a href="/rent-receipt-template">Templates</a>
+      <a href="/rental-application-form">Application form</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{@content}}
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col foot-about">
+      <p class="foot-brand">{{ site.name }}</p>
+      <p class="foot-note">Free rent receipt and rental paperwork tools. Nothing you type is uploaded — it stays in your own browser.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">Tools</p>
+      <a href="/">Rent receipt generator</a>
+      <a href="/receipt-generator">Receipt generator</a>
+      <a href="/proof-of-rent-payment">Proof of rent payment</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">Pages</p>
+      <a href="/rent-receipt-template">Rent receipt template</a>
+      <a href="/rental-application-form">Rental application form</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>&copy; {{ year }} {{ site.name }}. For records of real rent payments only. Not for reimbursement fraud, insurance claims or impersonating any business.</p>
+  </div>
+</footer>
+{{@body_end}}
+</body>
+</html>

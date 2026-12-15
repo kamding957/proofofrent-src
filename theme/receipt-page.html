@@ -1,0 +1,48 @@
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-style-default="{{ content.style_default }}"
+         data-kicker="Rent Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real rent payment."
+         data-f-paid="{{ content.label_paid }}"
+         data-f-from="{{ content.label_from }}"
+         data-f-for="{{ content.label_for }}"
+         data-f-period="{{ content.label_period }}"
+         data-f-balance="{{ content.label_balance }}"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="Property"
+         data-p-period="Rent period"
+         data-p-balance="Remaining balance">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>More rent receipt tools</h2>
+  <ul class="related-list">
+    <li><a href="/">Rent receipt generator — all five styles</a></li>
+    {{#each content.related_links as r}}
+    <li><a href="{{ r.href }}">{{ r.label }}</a></li>
+    {{/each}}
+  </ul>
+</section>

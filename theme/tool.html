@@ -1,0 +1,78 @@
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-kicker="Rent Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real rent payment."
+         data-f-paid="Paid to (landlord / property manager)"
+         data-f-from="Received from (tenant)"
+         data-f-for="Rental property address"
+         data-f-period="Rent period covered"
+         data-f-balance="Remaining balance, if any"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="Property"
+         data-p-period="Rent period"
+         data-p-balance="Remaining balance">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+{{#if content.style_cards}}
+<section class="wrap style-section" aria-labelledby="style-pick-head">
+  <div class="style-section-head">
+    <h2 id="style-pick-head">Pick a receipt style</h2>
+    <p>Five free layouts for the same receipt. Switch styles in the generator above and the details you typed stay exactly as they are.</p>
+  </div>
+  <div class="style-grid">
+    {{#each content.style_cards as s}}
+    <a class="style-card" href="{{ s.href }}">
+      <span class="mini-receipt mini-{{ s.key }}" aria-hidden="true">
+        <span class="mini-title"></span>
+        <span class="mini-line"></span>
+        <span class="mini-line mini-short"></span>
+        <span class="mini-line"></span>
+        <span class="mini-amount"></span>
+        <span class="mini-sign"></span>
+        <span class="mini-extra"></span>
+      </span>
+      <span class="style-card-name">{{ s.name }}</span>
+      <span class="style-card-tag">{{ s.tag }}</span>
+    </a>
+    {{/each}}
+  </div>
+  <div class="style-links">
+    <a class="btn btn-ghost" href="/rent-receipt-template">Rent receipt template overview</a>
+    <a class="btn btn-ghost" href="/printable-rent-receipt">Printable rent receipt</a>
+    <a class="btn btn-ghost" href="/landlord-rent-receipt">Landlord rent receipt</a>
+  </div>
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>Other rental paperwork</h2>
+  <ul class="related-list">
+    <li><a href="/rent-receipt-template">Rent receipt template you can copy or print</a></li>
+    <li><a href="/receipt-generator">Receipt generator for services, goods and cash jobs</a></li>
+    <li><a href="/proof-of-rent-payment">Proof of rent payment for lenders and agencies</a></li>
+    <li><a href="/rental-application-form">Printable rental application form</a></li>
+  </ul>
+</section>

@@ -1,0 +1,150 @@
+<div class="gen">
+  <form class="gen-form" id="receipt-form" autocomplete="off" novalidate>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-landlord" id="lb-paid">Paid to (landlord / business)</label>
+        <input id="f-landlord" name="landlord" type="text" placeholder="Dana Whitfield">
+      </div>
+      <div class="field">
+        <label for="f-tenant" id="lb-from">Received from (tenant / client)</label>
+        <input id="f-tenant" name="tenant" type="text" placeholder="Jordan Alvarez">
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-property" id="lb-for">Rental property address</label>
+      <input id="f-property" name="property" type="text" placeholder="1420 Maple Street, Apt 3B, Columbus, OH 43201">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-amount">Amount paid</label>
+        <div class="amount-input">
+          <select id="f-currency" name="currency" aria-label="Currency" tabindex="-1" hidden>
+            <option value="USD">$ USD</option>
+            <option value="GBP">&pound; GBP</option>
+            <option value="EUR">&euro; EUR</option>
+            <option value="CAD">$ CAD</option>
+            <option value="AUD">$ AUD</option>
+          </select>
+          <div class="currency-picker" id="currency-picker">
+            <button type="button" class="currency-toggle" id="currency-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="currency-menu" aria-label="Currency">
+              <span id="currency-toggle-text">$ USD</span>
+              <span class="currency-caret" aria-hidden="true"></span>
+            </button>
+            <ul class="currency-menu" id="currency-menu" role="listbox" aria-label="Currency" hidden>
+              <li class="currency-option" role="option" data-value="USD" aria-selected="true" tabindex="-1">$ USD</li>
+              <li class="currency-option" role="option" data-value="GBP" aria-selected="false" tabindex="-1">&pound; GBP</li>
+              <li class="currency-option" role="option" data-value="EUR" aria-selected="false" tabindex="-1">&euro; EUR</li>
+              <li class="currency-option" role="option" data-value="CAD" aria-selected="false" tabindex="-1">$ CAD</li>
+              <li class="currency-option" role="option" data-value="AUD" aria-selected="false" tabindex="-1">$ AUD</li>
+            </ul>
+          </div>
+          <input id="f-amount" name="amount" type="text" inputmode="decimal" placeholder="1850.00">
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-date-display">Date received</label>
+        <div class="date-field">
+          <input id="f-date-display" type="text" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY" aria-describedby="date-error">
+          <button type="button" class="date-toggle" id="date-calendar-toggle" aria-label="Open calendar" aria-haspopup="dialog" aria-expanded="false" aria-controls="receipt-calendar">
+            <svg class="date-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+          <div class="date-calendar" id="receipt-calendar" role="dialog" aria-label="Choose date" hidden>
+            <div class="cal-head">
+              <button type="button" class="cal-nav" data-cal-prev aria-label="Previous month">&lsaquo;</button>
+              <span class="cal-month" id="cal-month-label">December 2026</span>
+              <button type="button" class="cal-nav" data-cal-next aria-label="Next month">&rsaquo;</button>
+            </div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+            </div>
+            <div class="cal-days" id="cal-days" role="group" aria-labelledby="cal-month-label"></div>
+            <div class="cal-foot">
+              <button type="button" class="cal-today" id="cal-today-btn">Today</button>
+            </div>
+          </div>
+        </div>
+        <input id="f-date" name="date" type="hidden" value="">
+        <p class="date-error" id="date-error" role="alert" hidden>Enter a valid date as MM/DD/YYYY.</p>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-period" id="lb-period">Rent period covered</label>
+        <input id="f-period" name="period" type="text" placeholder="December 2026">
+      </div>
+      <div class="field">
+        <label for="f-method">Payment method</label>
+        <select id="f-method" name="method">
+          <option>Bank transfer</option>
+          <option>Cash</option>
+          <option>Check</option>
+          <option>Card payment</option>
+          <option>Money order</option>
+          <option>Zelle / Venmo / cash app</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-no">Receipt number <span class="hint-inline">(auto)</span></label>
+        <input id="f-no" name="receipt_no" type="text">
+      </div>
+      <div class="field">
+        <label for="f-balance" id="lb-balance">Remaining balance, if any</label>
+        <input id="f-balance" name="balance" type="text" inputmode="decimal" placeholder="Optional">
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-note">Note on this receipt <span class="hint-inline">(optional)</span></label>
+      <input id="f-note" name="note" type="text" placeholder="e.g. Paid in full, thank you">
+    </div>
+  </form>
+
+  <div class="gen-side">
+    <div class="style-picker" id="receipt-style-picker" role="group" aria-label="Receipt style">
+      <span class="style-picker-label">Style</span>
+      <div class="style-picker-btns">
+        <button type="button" class="style-btn" data-receipt-style="classic" aria-pressed="true">Classic</button>
+        <button type="button" class="style-btn" data-receipt-style="printable" aria-pressed="false">Printable</button>
+        <button type="button" class="style-btn" data-receipt-style="landlord" aria-pressed="false">Landlord</button>
+        <button type="button" class="style-btn" data-receipt-style="thermal" aria-pressed="false">Thermal</button>
+        <button type="button" class="style-btn" data-receipt-style="ledger" aria-pressed="false">Ledger</button>
+      </div>
+    </div>
+    <div class="paper-wrap">
+      <div class="paper" id="receipt-paper" aria-live="polite">
+        <div class="paper-banner paper-banner-printable">Cut along the dashed line &middot; Print at 100% on Letter or A4</div>
+        <div class="paper-banner paper-banner-landlord">Landlord copy &middot; Keep for your records</div>
+        <div class="paper-banner paper-banner-ledger">Ledger copy</div>
+        <p class="paper-kicker" id="p-kicker">Receipt</p>
+        <p class="paper-no"><span id="p-no">&nbsp;</span><span class="paper-no-sep">&middot;</span><span id="p-date">&nbsp;</span></p>
+        <dl class="paper-list">
+          <div><dt id="p-l-from">Received from</dt><dd id="p-tenant">&nbsp;</dd></div>
+          <div><dt id="p-l-paid">Paid to</dt><dd id="p-landlord">&nbsp;</dd></div>
+          <div><dt id="p-l-for">For</dt><dd id="p-property">&nbsp;</dd></div>
+          <div><dt id="p-l-period">Period</dt><dd id="p-period">&nbsp;</dd></div>
+          <div><dt>Payment method</dt><dd id="p-method">&nbsp;</dd></div>
+          <div id="row-balance"><dt id="p-l-balance">Remaining balance</dt><dd id="p-balance">&nbsp;</dd></div>
+        </dl>
+        <p class="paper-amount-label">Amount paid</p>
+        <p class="paper-amount" id="p-amount">$0.00</p>
+        <p class="paper-note" id="p-note"></p>
+        <div class="paper-sign">
+          <p class="paper-sign-line"></p>
+          <p class="paper-sign-label">Signature of the person receiving payment</p>
+        </div>
+        <p class="paper-foot" id="p-foot">This receipt records a real payment.</p>
+        <div class="paper-barcode" aria-hidden="true"></div>
+        <p class="paper-banner paper-banner-thermal">Thank you &middot; Please retain this receipt</p>
+        <div class="paper-stamp" aria-hidden="true"><span>PAID</span></div>
+      </div>
+    </div>
+    <div class="gen-actions">
+      <button class="btn btn-primary" type="button" id="print-receipt">Print / save as PDF</button>
+      <button class="btn btn-ghost" type="button" id="reset-receipt">Reset</button>
+      <button class="btn btn-ghost" type="button" id="copy-receipt">Copy as text</button>
+    </div>
+    <p class="gen-hint">Print / save as PDF opens your browser's print dialog &mdash; pick <strong>Save as PDF</strong>. What you type never leaves this browser.</p>
+  </div>
+</div>

@@ -1,0 +1,55 @@
+<article class="wrap article">
+  <p class="eyebrow">{{ content.eyebrow }}</p>
+  <h1 class="article-title">{{ content.h1 }}</h1>
+  <p class="article-lede">{{ content.lede }}</p>
+
+  <section class="style-overview" aria-labelledby="styles-head">
+    <h2 id="styles-head">Five rent receipt templates</h2>
+    <div class="style-grid">
+      {{#each content.style_cards as s}}
+      <div class="style-card" id="style-{{ s.key }}">
+        <a class="style-card-link" href="{{ s.href }}">
+          <span class="mini-receipt mini-{{ s.key }}" aria-hidden="true">
+            <span class="mini-title"></span>
+            <span class="mini-line"></span>
+            <span class="mini-line mini-short"></span>
+            <span class="mini-line"></span>
+            <span class="mini-amount"></span>
+            <span class="mini-sign"></span>
+            <span class="mini-extra"></span>
+          </span>
+          <span class="style-card-name">{{ s.name }}</span>
+          <span class="style-card-tag">{{ s.tag }}</span>
+        </a>
+        <p class="style-card-desc">{{ s.desc }}</p>
+        <p class="style-card-more"><a href="{{ s.href }}">{{ s.link_text }}</a></p>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+
+  <div class="prose">
+{{{ page.html }}}
+  </div>
+
+  {{#if content.faq}}
+  <section class="faq-section" aria-labelledby="faq-head">
+    <h2 id="faq-head">Questions people ask</h2>
+    {{#each content.faq as f}}
+    <details class="faq-item">
+      <summary>{{ f.q }}</summary>
+      <p>{{ f.a }}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <section class="related">
+    <h2>More rent receipt pages</h2>
+    <ul class="related-list">
+      <li><a href="/">Rent receipt generator — fill in and print</a></li>
+      <li><a href="/printable-rent-receipt">Printable rent receipt — cut lines and page margins</a></li>
+      <li><a href="/landlord-rent-receipt">Landlord rent receipt — payment record for landlords</a></li>
+    </ul>
+  </section>
+</article>

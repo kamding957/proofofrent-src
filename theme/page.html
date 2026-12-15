@@ -1,0 +1,31 @@
+<article class="wrap article">
+  <p class="eyebrow">{{ content.eyebrow }}</p>
+  <h1 class="article-title">{{ content.h1 }}</h1>
+  <p class="article-lede">{{ content.lede }}</p>
+  {{#if content.updated}}<p class="article-meta">Last updated {{ content.updated }}</p>{{/if}}
+  <div class="prose">
+{{{ page.html }}}
+  </div>
+
+  {{#if content.faq}}
+  <section class="faq-section" aria-labelledby="faq-head">
+    <h2 id="faq-head">Questions people ask</h2>
+    {{#each content.faq as f}}
+    <details class="faq-item">
+      <summary>{{ f.q }}</summary>
+      <p>{{ f.a }}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <section class="related">
+    <h2>Keep going</h2>
+    <ul class="related-list">
+      <li><a href="/">Rent receipt generator &mdash; fill in and print</a></li>
+      <li><a href="/rent-receipt-template">Rent receipt template you can copy by hand</a></li>
+      <li><a href="/proof-of-rent-payment">Proof of rent payment</a></li>
+      <li><a href="/rental-application-form">Rental application form</a></li>
+    </ul>
+  </section>
+</article>

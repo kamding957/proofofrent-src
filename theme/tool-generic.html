@@ -1,0 +1,47 @@
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-kicker="Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real payment for real work or goods."
+         data-f-paid="Paid to (business or person)"
+         data-f-from="Received from (client or buyer)"
+         data-f-for="What was paid for"
+         data-f-period="Work or service period"
+         data-f-balance="Amount still owed"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="For"
+         data-p-period="Period"
+         data-p-balance="Still owed">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>Other paperwork here</h2>
+  <ul class="related-list">
+    <li><a href="/">Rent receipt generator for landlords and tenants</a></li>
+    <li><a href="/proof-of-rent-payment">Proof of rent payment letter</a></li>
+    <li><a href="/rent-receipt-template">Rent receipt template to copy by hand</a></li>
+    <li><a href="/rental-application-form">Printable rental application form</a></li>
+  </ul>
+</section>

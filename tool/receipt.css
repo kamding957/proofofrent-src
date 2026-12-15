@@ -1,0 +1,173 @@
+/* generator layout */
+.gen{display:grid;grid-template-columns:1fr;gap:22px;border-top:1px dashed var(--line);padding-top:18px}
+.gen-form{margin:0}
+.gen-side{position:static}
+.gen-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.gen-hint{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);max-width:52ch}
+.gen-hint strong{color:var(--text)}
+.amount-input{display:flex;gap:8px;align-items:stretch}
+
+/* style picker: small monospace tabs */
+.style-picker{display:flex;align-items:center;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.style-picker-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.style-picker-btns{display:flex;flex-wrap:wrap;gap:5px}
+.style-btn{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:transparent;border:1px dashed var(--line);border-radius:0;min-height:30px;padding:0 9px;cursor:pointer}
+.style-btn:hover{border-color:var(--text)}
+.style-btn:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.style-btn[aria-pressed="true"]{background:var(--text);border:1px solid var(--text);color:var(--surface)}
+
+/* custom currency dropdown */
+.currency-picker{position:relative;flex:0 0 112px}
+.currency-toggle{width:100%;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:13px;color:var(--text);background:var(--surface);border:1px solid var(--text);border-radius:0;padding:8px 9px 8px 10px;cursor:pointer;text-align:left}
+.currency-toggle:hover{border-color:var(--text)}
+.currency-toggle:focus-visible{outline:none;border-color:var(--text);box-shadow:0 0 0 2px var(--text)}
+.currency-caret{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--text);flex:none;transition:transform 140ms ease}
+.currency-picker.is-open .currency-caret{transform:rotate(180deg)}
+.currency-menu{position:absolute;top:calc(100% + 4px);left:0;z-index:40;min-width:118px;margin:0;padding:0;list-style:none;background:var(--surface);border:1px solid var(--text);border-radius:0;box-shadow:none}
+.currency-menu[hidden]{display:none}
+.currency-option{padding:7px 10px;font-size:12px;color:var(--text);cursor:pointer;white-space:nowrap;border-bottom:1px dashed var(--line)}
+.currency-option:last-child{border-bottom:0}
+.currency-option:hover,.currency-option.is-active,.currency-option:focus{background:var(--bg);outline:none}
+.currency-option[aria-selected="true"]{font-weight:600}
+
+/* custom date input + English calendar */
+.field .date-field{position:relative;display:flex;align-items:stretch}
+.field .date-field input{flex:1 1 auto;min-width:0;width:auto;border-radius:0}
+.date-toggle{flex:none;width:40px;min-height:38px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);color:var(--text);background:var(--surface);border:1px solid var(--text);border-radius:0;cursor:pointer;padding:0}
+.date-toggle:hover{background:var(--bg)}
+.date-toggle:focus-visible{outline:none;border-color:var(--text);box-shadow:0 0 0 2px var(--text)}
+.date-icon{display:block}
+.date-calendar{position:absolute;top:calc(100% + 6px);right:0;z-index:45;width:282px;max-width:calc(100vw - 32px);padding:12px;background:var(--surface);border:1px solid var(--text);border-radius:0;box-shadow:none;box-sizing:border-box;color:var(--text);font-family:var(--mono)}
+.date-calendar[hidden]{display:none}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cal-month{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+.cal-nav{width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:17px;line-height:1;color:var(--text);background:transparent;border:1px solid var(--text);border-radius:0;cursor:pointer;padding:0}
+.cal-nav:hover{background:var(--text);color:var(--surface)}
+.cal-nav:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.cal-weekdays{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-bottom:4px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);text-align:center}
+.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-day,.cal-blank{height:32px}
+.cal-day{border:1px solid transparent;border-radius:0;background:transparent;color:var(--text);font-family:var(--mono);font-size:11.5px;cursor:pointer;padding:0}
+.cal-day:hover{border-color:var(--text)}
+.cal-day:focus-visible{outline:2px solid var(--text);outline-offset:1px}
+.cal-day.is-today{background:var(--text);border-color:var(--text);color:var(--surface);font-weight:700}
+.cal-day.is-selected{background:var(--text);border-color:var(--text);color:var(--surface);font-weight:600}
+.cal-foot{display:flex;justify-content:flex-end;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.cal-today{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:transparent;border:1px solid var(--text);border-radius:0;padding:6px 10px;cursor:pointer}
+.cal-today:hover{background:var(--text);color:var(--surface)}
+.date-error{margin:5px 0 0;font-size:12px;color:var(--accent);font-weight:600}
+.date-error[hidden]{display:none}
+.field .date-field input.is-invalid{border-color:var(--accent)}
+
+/* receipt paper: one strip of thermal paper */
+.paper-wrap{position:relative;padding-top:0}
+.paper-wrap::before{display:none}
+.paper{
+  position:relative;background:var(--surface);color:var(--text);
+  border:1px solid var(--line);border-radius:1px;box-shadow:var(--shadow);
+  padding:18px 18px 16px;font-family:var(--mono);font-size:13px;
+  font-variant-numeric:tabular-nums;
+}
+.paper-banner,.paper-barcode{display:none}
+.paper-banner{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.paper-kicker{margin:0 0 4px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--text);text-align:center}
+.paper-no{margin:0 0 14px;text-align:center;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.paper-no-sep{margin:0 6px}
+.paper-list{margin:0 0 14px;border-top:1px dashed var(--line)}
+.paper-list > div{display:grid;grid-template-columns:40% 1fr;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.paper-list dt{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.paper-list dd{margin:0;font-size:12px;color:var(--text);word-break:break-word}
+.paper-amount-label{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.paper-amount{font-family:var(--mono);font-size:23px;font-weight:700;line-height:1.25;margin:0 0 12px;letter-spacing:-.01em;color:var(--text)}
+.paper-note{margin:0 0 14px;font-size:11.5px;color:var(--muted);min-height:1em}
+.paper-sign{margin-top:14px}
+.paper-sign-line{margin:0 0 5px;border-bottom:1px solid var(--text);height:24px;max-width:230px}
+.paper-sign-label{margin:0;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.paper-foot{margin:14px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.paper-stamp{display:flex;position:absolute;right:16px;top:14px;width:auto;height:auto;padding:3px 7px;border:2px solid var(--accent);border-radius:1px;align-items:center;justify-content:center;transform:rotate(-6deg);color:var(--accent);font-family:var(--mono);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px;opacity:.9;line-height:1}
+.paper-stamp span{display:block}
+
+/* 1. Classic — minimal black and white */
+.rc-style-classic .paper{background:var(--surface);border:1px solid var(--line);border-radius:0;box-shadow:var(--shadow);padding:20px 20px 18px}
+
+/* 2. Printable — cut lines and page margins */
+.rc-style-printable .paper{
+  padding:30px 32px 26px;max-width:none;border:1px dashed var(--muted);border-radius:0;
+  background-color:var(--surface);
+  background-image:
+    linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),
+    linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted));
+  background-size:16px 1px,1px 16px,16px 1px,1px 16px;
+  background-position:left 8px top 8px,left 8px top 8px,right 8px bottom 8px,right 8px bottom 8px;
+  background-repeat:no-repeat;
+}
+.rc-style-printable .paper-banner-printable{display:block;margin:0 0 12px;text-align:center}
+.rc-style-printable .paper-stamp{right:24px;top:24px}
+
+/* 3. Landlord — boxed copy for the landlord's records */
+.rc-style-landlord .paper{border:1px solid var(--text);border-radius:0;padding:18px 18px 16px}
+.rc-style-landlord .paper-banner-landlord{display:block;margin:0 0 12px;padding:5px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);text-align:center;color:var(--text)}
+.rc-style-landlord .paper-kicker{text-align:left;font-size:12px;letter-spacing:.1em;margin-bottom:2px}
+.rc-style-landlord .paper-no{text-align:left;margin-bottom:12px}
+.rc-style-landlord .paper-list{border-top:1px solid var(--text)}
+.rc-style-landlord .paper-list > div{grid-template-columns:44% 1fr;padding:7px 0}
+.rc-style-landlord .paper-list dd{font-weight:600}
+.rc-style-landlord .paper-list dt{text-transform:none;letter-spacing:0;font-size:11px}
+.rc-style-landlord .paper-amount-label{text-transform:none;letter-spacing:0;font-size:11px}
+.rc-style-landlord .paper-amount{border:1px solid var(--text);padding:6px 10px;display:inline-block;min-width:170px;font-size:22px;margin-bottom:14px}
+.rc-style-landlord .paper-sign{margin-top:12px;border:1px dashed var(--line);padding:10px}
+.rc-style-landlord .paper-sign-line{max-width:none;border-bottom:1px solid var(--text)}
+.rc-style-landlord .paper-sign-label{font-size:11px;letter-spacing:0;text-transform:none}
+.rc-style-landlord .paper-stamp{right:14px;top:48px}
+
+/* 4. Thermal — narrow till-receipt style */
+.rc-style-thermal .paper{max-width:330px;margin:0 auto;background:var(--surface);border:0;border-top:2px dashed var(--text);border-bottom:2px dashed var(--text);border-radius:0;box-shadow:var(--shadow);padding:20px 18px 16px}
+.rc-style-thermal .paper-kicker{font-size:12px;letter-spacing:.24em}
+.rc-style-thermal .paper-no{font-size:11px;margin-bottom:12px}
+.rc-style-thermal .paper-list > div{display:flex;justify-content:space-between;gap:10px;padding:5px 0}
+.rc-style-thermal .paper-list dt{white-space:nowrap;font-size:11px}
+.rc-style-thermal .paper-list dd{font-size:11.5px;text-align:right}
+.rc-style-thermal .paper-amount-label{text-align:center;margin-top:10px}
+.rc-style-thermal .paper-amount{font-size:24px;text-align:center;margin:2px 0 10px}
+.rc-style-thermal .paper-note{text-align:center;font-size:12px}
+.rc-style-thermal .paper-sign{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.rc-style-thermal .paper-sign-line{max-width:none;border-bottom:1px dashed var(--text);height:22px}
+.rc-style-thermal .paper-sign-label{letter-spacing:0;text-transform:none}
+.rc-style-thermal .paper-foot{text-align:center;border-top:1px dashed var(--line)}
+.rc-style-thermal .paper-barcode{display:block;height:24px;margin:10px auto 4px;max-width:200px;background:repeating-linear-gradient(90deg,var(--text) 0 2px,transparent 2px 4px,var(--text) 4px 5px,transparent 5px 8px,var(--text) 8px 11px,transparent 11px 13px)}
+.rc-style-thermal .paper-banner-thermal{display:block;text-align:center;font-size:11px;letter-spacing:.12em;margin-top:6px}
+.rc-style-thermal .paper-stamp{position:static;margin:10px auto 0;transform:rotate(-3deg);width:fit-content}
+
+/* 5. Ledger — ruled bookkeeping lines with a stamp slot */
+.rc-style-ledger .paper{background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,var(--line) 25px,var(--line) 26px);border:1px solid var(--line);border-radius:0;padding-right:100px}
+.rc-style-ledger .paper-banner-ledger{display:block;margin:0 0 8px;text-align:right;font-size:11px;letter-spacing:.12em;color:var(--muted)}
+.rc-style-ledger .paper-kicker{text-align:left}
+.rc-style-ledger .paper-no{text-align:left}
+.rc-style-ledger .paper-list{border-top:1px solid var(--text)}
+.rc-style-ledger .paper-list > div{border-bottom:1px dashed var(--line);padding:6px 0}
+.rc-style-ledger .paper-sign-line{max-width:200px;border-bottom:1px solid var(--text)}
+.rc-style-ledger .paper-stamp{right:18px;top:54px}
+
+/* print: receipt only */
+@media print{
+  .style-picker,.currency-picker,.currency-menu,.date-toggle,.date-calendar{display:none !important}
+  .paper{box-shadow:none;border-radius:0;background:var(--surface);color:var(--text);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .rc-style-classic .paper{border:0;padding:0;max-width:520px}
+  .rc-style-printable .paper{max-width:none;width:auto;border:1px dashed var(--muted);padding:14mm;margin:0;background-color:var(--surface);background-image:linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted));background-size:16px 1px,1px 16px,16px 1px,1px 16px;background-position:left 8px top 8px,left 8px top 8px,right 8px bottom 8px,right 8px bottom 8px;background-repeat:no-repeat}
+  .rc-style-landlord .paper{max-width:640px;border:1px solid var(--text);padding:10mm;page-break-inside:avoid}
+  .rc-style-thermal .paper{max-width:80mm;margin:0;border:0;border-top:2px dashed var(--text);border-bottom:2px dashed var(--text);padding:8mm 5mm;page-break-inside:avoid}
+  .rc-style-ledger .paper{max-width:640px;border:1px solid var(--line);padding:9mm;padding-right:30mm;background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,var(--line) 25px,var(--line) 26px);page-break-inside:avoid}
+  .rc-style-ledger .paper-stamp{right:12mm;top:12mm}
+  .rc-style-thermal .paper-stamp{position:static;margin:10px auto 0}
+  .paper-list>div,.paper-sign{break-inside:avoid}
+}
+
+@media (max-width:600px){
+  .style-picker-label{width:100%}
+  .currency-picker{flex:0 0 106px}
+  .rc-style-printable .paper{padding:22px 16px 20px}
+  .rc-style-thermal .paper{max-width:100%}
+  .rc-style-landlord .paper-stamp{top:44px;right:10px}
+  .rc-style-ledger .paper{padding-right:20px}
+  .rc-style-ledger .paper-stamp{position:static;margin:10px 0 0 auto}
+}
