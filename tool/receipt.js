@@ -108,6 +108,7 @@ function closeCurrencyMenu(focusToggle) {
 }
 function openCurrencyMenu() {
   if (!currencyMenu) return;
+  if (typeof isMethodOpen === "function" && isMethodOpen()) closeMethodMenu(false);
   currencyMenu.hidden = false;
   if (currencyPicker) currencyPicker.classList.add("is-open");
   if (currencyToggle) currencyToggle.setAttribute("aria-expanded", "true");
@@ -154,6 +155,95 @@ if (currencyToggle && currencyMenu) {
     if (!isCurrencyOpen()) return;
     if (currencyPicker && currencyPicker.contains(e.target)) return;
     closeCurrencyMenu(false);
+  });
+}
+
+/* custom payment-method dropdown (the original select stays in the form as the value store) */
+var methodPicker = $("#method-picker");
+var methodToggle = $("#method-toggle");
+var methodToggleText = $("#method-toggle-text");
+var methodMenu = $("#method-menu");
+var methodOptions = methodMenu ? methodMenu.querySelectorAll("[data-value]") : [];
+var methodLabels = {};
+var activeMethodIndex = 0;
+if (el.method) {
+  Array.prototype.forEach.call(el.method.options, function (opt) {
+    methodLabels[opt.value] = opt.textContent.trim();
+  });
+}
+function isMethodOpen() { return !!(methodMenu && !methodMenu.hasAttribute("hidden")); }
+function setActiveMethodIndex(idx, focus) {
+  if (!methodOptions.length) return;
+  activeMethodIndex = (idx + methodOptions.length) % methodOptions.length;
+  Array.prototype.forEach.call(methodOptions, function (opt, i) {
+    opt.classList.toggle("is-active", i === activeMethodIndex);
+  });
+  if (focus) methodOptions[activeMethodIndex].focus();
+}
+function updateMethodUI(value) {
+  if (!value && el.method && el.method.options.length) value = el.method.options[0].value;
+  if (methodToggleText) methodToggleText.textContent = methodLabels[value] || value;
+  Array.prototype.forEach.call(methodOptions, function (opt) {
+    opt.setAttribute("aria-selected", opt.getAttribute("data-value") === value ? "true" : "false");
+  });
+}
+function closeMethodMenu(focusToggle) {
+  if (!methodMenu) return;
+  methodMenu.hidden = true;
+  if (methodPicker) methodPicker.classList.remove("is-open");
+  if (methodToggle) methodToggle.setAttribute("aria-expanded", "false");
+  if (focusToggle && methodToggle) methodToggle.focus();
+}
+function openMethodMenu() {
+  if (!methodMenu) return;
+  if (isCurrencyOpen()) closeCurrencyMenu(false);
+  if (typeof isDatePopOpen === "function" && isDatePopOpen()) closeDatePop(false);
+  methodMenu.hidden = false;
+  if (methodPicker) methodPicker.classList.add("is-open");
+  if (methodToggle) methodToggle.setAttribute("aria-expanded", "true");
+  var current = el.method && el.method.value ? el.method.value : "Bank transfer";
+  var currentIndex = 0;
+  Array.prototype.forEach.call(methodOptions, function (opt, i) {
+    if (opt.getAttribute("data-value") === current) currentIndex = i;
+  });
+  setActiveMethodIndex(currentIndex, true);
+}
+function chooseMethod(opt) {
+  if (!opt) return;
+  var value = opt.getAttribute("data-value");
+  if (el.method) el.method.value = value;
+  updateMethodUI(value);
+  closeMethodMenu(true);
+  render();
+}
+if (methodToggle && methodMenu) {
+  methodToggle.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (isMethodOpen()) closeMethodMenu(true); else openMethodMenu();
+  });
+  methodToggle.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!isMethodOpen()) openMethodMenu();
+    }
+  });
+  Array.prototype.forEach.call(methodOptions, function (opt, idx) {
+    opt.addEventListener("click", function (e) { e.stopPropagation(); chooseMethod(opt); });
+    opt.addEventListener("mouseenter", function () { setActiveMethodIndex(idx, false); });
+  });
+  methodMenu.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown") { e.preventDefault(); setActiveMethodIndex(activeMethodIndex + 1, true); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActiveMethodIndex(activeMethodIndex - 1, true); }
+    else if (e.key === "Home") { e.preventDefault(); setActiveMethodIndex(0, true); }
+    else if (e.key === "End") { e.preventDefault(); setActiveMethodIndex(methodOptions.length - 1, true); }
+    else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); chooseMethod(methodOptions[activeMethodIndex]); }
+    else if (e.key === "Escape") { e.preventDefault(); closeMethodMenu(true); }
+    else if (e.key === "Tab") { closeMethodMenu(false); }
+  });
+  document.addEventListener("click", function (e) {
+    if (!isMethodOpen()) return;
+    if (methodPicker && methodPicker.contains(e.target)) return;
+    closeMethodMenu(false);
   });
 }
 
@@ -468,6 +558,7 @@ if (el.period && !el.period.value) el.period.value = currentPeriod();
 if (el.no && !el.no.value) el.no.value = makeReceiptNo();
 restore();
 updateCurrencyUI(el.currency ? el.currency.value : "USD");
+updateMethodUI(el.method ? el.method.value : "Bank transfer");
 syncDateDisplay(el.date ? el.date.value : todayISO());
 
 form.addEventListener("input", render);

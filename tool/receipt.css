@@ -170,6 +170,85 @@
   color: var(--accent);
 }
 
+/* custom payment-method dropdown */
+.method-picker {
+  position: relative;
+  width: 100%;
+}
+.method-toggle {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--input-bg);
+  border: 0;
+  border-bottom: 1.5px solid var(--line-strong);
+  border-radius: 0;
+  padding: 8px 10px 8px 11px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.method-toggle:hover { background: #EFEBE1; }
+.method-toggle:focus-visible {
+  outline: none;
+  background: var(--input-focus-bg);
+  border-bottom-color: var(--accent);
+  box-shadow: inset 0 -1px 0 var(--accent);
+}
+.method-caret {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid var(--text);
+  flex: none;
+  transition: transform 140ms ease;
+}
+.method-picker.is-open .method-caret { transform: rotate(180deg); }
+.method-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 40;
+  min-width: 100%;
+  max-height: 280px;
+  overflow: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface-paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+}
+.method-menu[hidden] { display: none; }
+.method-option {
+  padding: 8px 12px;
+  font-size: 13.5px;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line);
+}
+.method-option:last-child { border-bottom: 0; }
+.method-option:hover,
+.method-option.is-active,
+.method-option:focus {
+  background: var(--input-bg);
+  outline: none;
+}
+.method-option[aria-selected="true"] {
+  font-weight: 600;
+  color: var(--accent);
+}
+
 /* custom date input + English calendar */
 .field .date-field {
   position: relative;
@@ -568,7 +647,7 @@
 
 /* print: receipt only */
 @media print {
-  .style-picker, .currency-picker, .currency-menu, .date-toggle, .date-calendar { display: none !important; }
+  .style-picker, .currency-picker, .currency-menu, .method-picker, .method-menu, .date-toggle, .date-calendar { display: none !important; }
   .paper {
     box-shadow: none;
     border-radius: 0;

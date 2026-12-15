@@ -73,8 +73,8 @@
         <input id="f-period" name="period" type="text" placeholder="December 2026">
       </div>
       <div class="field">
-        <label for="f-method">Payment method</label>
-        <select id="f-method" name="method">
+        <label for="method-toggle">Payment method</label>
+        <select id="f-method" name="method" tabindex="-1" hidden>
           <option>Bank transfer</option>
           <option>Cash</option>
           <option>Check</option>
@@ -83,6 +83,21 @@
           <option>Zelle / Venmo / cash app</option>
           <option>Other</option>
         </select>
+        <div class="method-picker" id="method-picker">
+          <button type="button" class="method-toggle" id="method-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="method-menu" aria-label="Payment method">
+            <span id="method-toggle-text">Bank transfer</span>
+            <span class="method-caret" aria-hidden="true"></span>
+          </button>
+          <ul class="method-menu" id="method-menu" role="listbox" aria-label="Payment method" hidden>
+            <li class="method-option" role="option" data-value="Bank transfer" aria-selected="true" tabindex="-1">Bank transfer</li>
+            <li class="method-option" role="option" data-value="Cash" aria-selected="false" tabindex="-1">Cash</li>
+            <li class="method-option" role="option" data-value="Check" aria-selected="false" tabindex="-1">Check</li>
+            <li class="method-option" role="option" data-value="Card payment" aria-selected="false" tabindex="-1">Card payment</li>
+            <li class="method-option" role="option" data-value="Money order" aria-selected="false" tabindex="-1">Money order</li>
+            <li class="method-option" role="option" data-value="Zelle / Venmo / cash app" aria-selected="false" tabindex="-1">Zelle / Venmo / cash app</li>
+            <li class="method-option" role="option" data-value="Other" aria-selected="false" tabindex="-1">Other</li>
+          </ul>
+        </div>
       </div>
     </div>
     <div class="field-row">
