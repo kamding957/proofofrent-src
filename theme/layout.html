@@ -4,14 +4,38 @@
 {{@head}}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<script>
+(function(){
+  try {
+    var q = new URLSearchParams(window.location.search).get("theme");
+    var valid = { notary: 1, ledgerbook: 1, swiss: 1 };
+    var saved = localStorage.getItem("por-preview-theme");
+    var t = (q && valid[q]) ? q : ((saved && valid[saved]) ? saved : "notary");
+    document.documentElement.setAttribute("data-site-theme", t);
+  } catch (e) {
+    document.documentElement.setAttribute("data-site-theme", "notary");
+  }
+})();
+</script>
 </head>
 <body>
+<div class="theme-bar" id="theme-bar" role="region" aria-label="Visual style preview">
+  <div class="wrap theme-bar-inner">
+    <span class="theme-bar-label">Brand direction preview</span>
+    <div class="theme-bar-btns" role="group" aria-label="Choose visual style">
+      <button type="button" class="theme-bar-btn" data-site-theme="notary" aria-pressed="true">01 Notary Desk · Seal Red</button>
+      <button type="button" class="theme-bar-btn" data-site-theme="ledgerbook" aria-pressed="false">02 Ledger Book · Banker Green</button>
+      <button type="button" class="theme-bar-btn" data-site-theme="swiss" aria-pressed="false">03 Swiss Press · Vermilion</button>
+    </div>
+    <button type="button" class="theme-bar-hide" id="theme-bar-hide" aria-label="Hide style preview bar">Hide</button>
+  </div>
+</div>
 <a class="skip" href="#main">Skip to the generator</a>
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand" href="/">
-      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 28 28" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3H23V25L19.5 22.5L16 25L12.5 22.5L9 25L5 22.5V3Z" stroke="currentColor" stroke-width="1.65" stroke-linejoin="miter"/><path d="M9.5 11.5L14 7.5L18.5 11.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="miter"/><path d="M9 15.5H15M9 18.5H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/><rect x="16.5" y="15.5" width="4" height="4" class="brand-seal"/></svg></span>
       <span class="brand-name">{{ site.name }}</span>
     </a>
     <nav class="nav" aria-label="Main">

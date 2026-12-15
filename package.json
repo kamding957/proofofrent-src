@@ -1,0 +1,16 @@
+{
+  "name": "proofofrent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "marked": "^18.4.2"
+  }
+}
