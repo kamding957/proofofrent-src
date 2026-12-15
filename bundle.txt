@@ -1,0 +1,2580 @@
+
+
+===== FILE: site.json =====
+
+{
+  "site": {
+    "id": "s_4z4u4i22375a5c",
+    "domain": "proofofrent.com",
+    "name": "Proof of Rent",
+    "type": "工具站",
+    "locale": "en",
+    "status": "live",
+    "settings": {
+      "stealth": "strict",
+      "stealth_key": "85db8b5e0d75841212bd1a0f",
+      "icon": {
+        "svg": "/_a/icon.fd8e3f5487.svg",
+        "png512": "/_a/icon-512.453b0891cf.png",
+        "png192": "/_a/icon-192.ca4cffeb2d.png",
+        "png96": "/_a/icon-96.37a5bd42e8.png",
+        "apple": "/_a/icon-180.dd51c3e884.png",
+        "ico": "/_a/icon-48.dfe8957e35.png",
+        "favicon_ico": "/_a/favicon.d469e8886d.ico"
+      },
+      "share_image": {
+        "url": "/_a/share.9490dd75b8.png",
+        "width": 1200,
+        "height": 630,
+        "alt": "Proof of Rent — a free rent receipt generator: fill in, print and sign in your browser."
+      },
+      "pvuv_site": "WJ9sFDaU",
+      "pvuv_ingest_token": "（已配置）",
+      "stealth_since": 1797254963411,
+      "pvuv_proxy_ok": 1797254964313
+    },
+    "brief": "目标关键词：rent receipt（美国月均 9,900，KD 20.4）、receipt generator（6,600）、rent receipt template（5,400）、rental application form。搜索的人要什么：房东、租客、物业方要一张能打印、能签字、能发给对方的租金收据或付款证明，免注册、手机上填完立刻下载 PDF。定位：真实业务的租赁文书工具，不碰 fake receipt、不做仿冒商户小票。设计方向：像一份干净的法律文书表单，纸张感、克制、可信，首屏就是生成器。",
+    "published_version": 1,
+    "live_version": 1,
+    "created_at": 1797253279885,
+    "updated_at": 1797254967634,
+    "deleted_at": 0
+  },
+  "domain": {
+    "ready": true,
+    "note": "proofofrent.com 已绑到这个引擎，访客能打开。",
+    "registrar": "Spaceship, Inc."
+  },
+  "open_issues": {
+    "count": 0
+  },
+  "crawler_hints": {
+    "confirmed": false,
+    "text": "Crawler Hints：未确认（可选；Cloudflare 的 API 文档里没有这个开关，引擎查不到；想开就按上线清单 crawler_hints 那一项去 Cloudflare 打开）"
+  },
+  "theme": [
+    {
+      "path": "layout.html",
+      "bytes": 1955,
+      "updated_at": 1797268213551
+    },
+    {
+      "path": "page.html",
+      "bytes": 1067,
+      "updated_at": 1797253328758
+    },
+    {
+      "path": "receipt-page.html",
+      "bytes": 1536,
+      "updated_at": 1797265323018
+    },
+    {
+      "path": "rent-receipt-templates.html",
+      "bytes": 1982,
+      "updated_at": 1797265331329
+    },
+    {
+      "path": "script.js",
+      "bytes": 233,
+      "updated_at": 1797253522446
+    },
+    {
+      "path": "style.css",
+      "bytes": 15137,
+      "updated_at": 1797268382626
+    },
+    {
+      "path": "tool-generic.html",
+      "bytes": 1614,
+      "updated_at": 1797253522350
+    },
+    {
+      "path": "tool.html",
+      "bytes": 2970,
+      "updated_at": 1797265338979
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "kind": "tool",
+      "title": "Rent Receipt Generator – Free, Printable, No Sign-Up",
+      "status": "ready",
+      "template": "tool.html"
+    },
+    {
+      "path": "/landlord-rent-receipt",
+      "kind": "tool",
+      "title": "Landlord Rent Receipt – Free Printable Proof of Rent Paid",
+      "status": "ready",
+      "template": "receipt-page.html"
+    },
+    {
+      "path": "/printable-rent-receipt",
+      "kind": "tool",
+      "title": "Printable Rent Receipt – Free Blank & Simple Form to Print",
+      "status": "ready",
+      "template": "receipt-page.html"
+    },
+    {
+      "path": "/privacy",
+      "kind": "legal",
+      "title": "Privacy Policy – Nothing You Type Leaves Your Browser",
+      "status": "ready",
+      "template": "page.html"
+    },
+    {
+      "path": "/proof-of-rent-payment",
+      "kind": "tool",
+      "title": "Proof of Rent Payment – Free Printable Receipt and Letter",
+      "status": "ready",
+      "template": "tool.html"
+    },
+    {
+      "path": "/receipt-generator",
+      "kind": "tool",
+      "title": "Receipt Generator – Free Printable Receipt Maker, No Login",
+      "status": "ready",
+      "template": "tool-generic.html"
+    },
+    {
+      "path": "/rent-receipt-template",
+      "kind": "page",
+      "title": "Rent Receipt Template – Free Printable Blank Form",
+      "status": "ready",
+      "template": "rent-receipt-templates.html"
+    },
+    {
+      "path": "/rental-application-form",
+      "kind": "page",
+      "title": "Rental Application Form – Free Printable Template",
+      "status": "ready",
+      "template": "page.html"
+    },
+    {
+      "path": "/terms",
+      "kind": "legal",
+      "title": "Terms of Use – Real Rent Payments Only",
+      "status": "ready",
+      "template": "page.html"
+    }
+  ]
+}
+
+
+
+===== FILE: pages/_index.md =====
+
+---
+{
+  "id": "p_5k4v5d0v6e4y1j",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "tool",
+  "path": "/",
+  "title": "Rent Receipt Generator – Free, Printable, No Sign-Up",
+  "description": "Create a free rent receipt in your browser: enter landlord, tenant, amount and period, then print or save as PDF. No sign-up, no watermark, nothing uploaded.",
+  "template": "tool.html",
+  "content": {
+    "defaults": {
+      "amount": "1850.00",
+      "landlord": "Dana Whitfield",
+      "property": "1420 Maple Street, Apt 3B, Columbus, OH 43201",
+      "tenant": "Jordan Alvarez"
+    },
+    "eyebrow": "Free · No sign-up · Nothing uploaded",
+    "faq": [
+      {
+        "a": "Yes. Fill in the form and press Print / save as PDF — the receipt is complete and there is no watermark, no account and no limit on how many you make.",
+        "q": "Is this rent receipt generator really free?"
+      },
+      {
+        "a": "It is not required by every state, but landlords should issue one for every payment, and tenants should ask for one when paying cash. It is the simplest proof that a specific payment covered a specific rental period.",
+        "q": "Is a rent receipt legally required?"
+      },
+      {
+        "a": "Both. The date received is the day the money arrived — that is what matters for a late-payment dispute. The rent period is the month the payment covers. They are often different days, so the receipt records both.",
+        "q": "Should I put the payment date or the rent month?"
+      },
+      {
+        "a": "Yes, if you mark the remaining balance. A partial payment is not a problem as long as the receipt says so — what causes disputes is a receipt that looks like payment in full.",
+        "q": "Can I use this for a partial rent payment?"
+      },
+      {
+        "a": "No. Everything you type stays in your own browser: the preview is built locally and nothing is uploaded to a server. That is also why your entries are still there next month — they are saved in this browser only.",
+        "q": "Does the landlord's or tenant's information get stored on your server?"
+      },
+      {
+        "a": "The generator writes USD, GBP, EUR, CAD and AUD. For other currencies, generate the receipt and write the currency code next to the amount by hand before signing.",
+        "q": "Does it work outside the United States?"
+      }
+    ],
+    "h1": "Free Rent Receipt Generator",
+    "lede": "Fill in who paid, who received it and the amount — then print or save a clean, signable rent receipt as a PDF. No sign-up, no watermark, nothing leaves your browser.",
+    "style_cards": [
+      {
+        "key": "classic",
+        "name": "Classic",
+        "tag": "Simple black-and-white",
+        "href": "/rent-receipt-template#style-classic"
+      },
+      {
+        "key": "printable",
+        "name": "Printable",
+        "tag": "Cut lines and page margins",
+        "href": "/printable-rent-receipt"
+      },
+      {
+        "key": "landlord",
+        "name": "Landlord",
+        "tag": "Boxed copy for the property file",
+        "href": "/landlord-rent-receipt"
+      },
+      {
+        "key": "thermal",
+        "name": "Thermal",
+        "tag": "Narrow till-receipt style",
+        "href": "/rent-receipt-template#style-thermal"
+      },
+      {
+        "key": "ledger",
+        "name": "Ledger",
+        "tag": "Ruled bookkeeping lines",
+        "href": "/rent-receipt-template#style-ledger"
+      }
+    ]
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253388428,
+  "updated_at": 1797265386961,
+  "noindex": false,
+  "tool": "receipt",
+  "content_updated_at": 1797265386961
+}
+---
+A rent receipt is the proof that money changed hands for a place to live. Landlords use it to close the loop on a month's rent; tenants use it to prove they paid. Without one, both sides are left with a bank statement that shows a transfer but not what it was for — and that gap causes real problems at tax time, at the end of a lease, and when a tenant needs to show a lender or a caseworker that rent has been paid on time.
+
+This generator builds that receipt in your browser in about a minute. Fill in who paid, who received it, the property, the amount and the period; the preview on the right updates as you type; then print it or save it as a PDF. There is no account, no upload and no watermark.
+
+## When you actually need a rent receipt
+
+- **Tenant asks for proof of payment.** The most common reason. A cancelled check or a Zelle screenshot is not a receipt — it does not say what the payment was for.
+- **Landlord keeps records for taxes.** Rent is income. A numbered, dated receipt per payment makes the year-end total easy to defend.
+- **Rent is paid in cash.** Cash leaves no trail. A signed receipt is the only record either side has.
+- **A third party needs the proof.** Housing assistance programs, a mortgage lender reviewing rental history, a visa or residency application, or a university confirming a student's address.
+- **Security deposit or first month paid at move-in.** The receipt for that payment is what you will point to when the deposit is returned — or when it is not.
+- **A dispute starts.** "I already paid" is a sentence. A receipt with a date, an amount, a period and a signature is evidence.
+
+## What a complete rent receipt contains
+
+| Field | Why it matters |
+| --- | --- |
+| Receipt number | Lets you refer to one payment out of twelve without confusion |
+| Date received | The day money arrived, not the day the month started |
+| Payer and payee full names | Ties the record to two identifiable people |
+| Property address | Shows which unit the money is for, if you own more than one |
+| Rent period covered | Distinguishes December's payment from January's |
+| Amount, in figures | The number everyone will check |
+| Payment method | Explains any mismatch with a bank statement |
+| Remaining balance | Flags a partial payment before it becomes an argument |
+| Signature | What turns a note into something a third party will accept |
+
+Most of these are optional in the sense that no law enforces them — but each one is a question somebody will eventually ask. Fill them all in once and the receipt answers everything.
+
+## How to use this page
+
+1. Type the landlord or property manager's name under **Received by**, and the tenant's name under **Received from**.
+2. Add the rental address, including the unit number.
+3. Enter the amount. Use a plain number such as `1850` or `1850.00` — the currency symbol is added for you and you can switch between USD, GBP, EUR, CAD and AUD.
+4. Set the date the money was received and the period it covers. Both default to today and this month, so you only change them when you are catching up on an older payment.
+5. Pick the payment method, and add the remaining balance if the payment was partial.
+6. Press **Print / save as PDF**. In the print dialog choose *Save as PDF* (Chrome, Edge and Safari all have it) and you get a file you can email, text or attach to a lease file.
+
+The receipt number is generated for you, and every field you type is remembered in this browser so next month's receipt takes seconds. Nothing is sent to a server at any point — close the tab and the data stays on your machine.
+
+## Information that depends on where you live
+
+Rent receipt requirements are not uniform. Some jurisdictions require a written receipt for cash payments on request; some rental assistance programs insist on a signed receipt with the landlord's contact details; some tenancy boards accept a bank statement instead. If the receipt is going to a government agency, a lender or a subsidy program, check what that office asks for before you hand it over — the format here covers what those forms usually want, but it cannot know every local rule.
+
+Two habits prevent most trouble: keep the receipt number sequential and never reuse one, and keep a copy of every receipt you issue for at least as long as you keep your tax records. A folder of PDFs named by month and property is enough.
+
+## If you are the tenant, not the landlord
+
+You can fill this out yourself and ask the landlord to confirm it — but the signature has to come from the person who received the money, otherwise the document proves nothing. Write the receipt, print two copies, sign both and leave one with them. If the landlord will not sign, keep your own record anyway: the receipt plus the matching bank transfer is much stronger than either alone.
+
+
+===== FILE: pages/landlord-rent-receipt.md =====
+
+---
+{
+  "id": "p_223i321b2i5815",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "tool",
+  "path": "/landlord-rent-receipt",
+  "title": "Landlord Rent Receipt – Free Printable Proof of Rent Paid",
+  "description": "A free landlord rent receipt for documenting each payment: rent period, amount, payment method and signature, plus what to keep for taxes and disputes.",
+  "template": "receipt-page.html",
+  "content": {
+    "eyebrow": "Landlord copy · Free · No sign-up",
+    "h1": "Landlord Rent Receipt",
+    "lede": "Record every rent payment the way a landlord needs it: payment method, period covered, signature and a copy that holds up at tax time. Preset to the Landlord style; switch layouts without retyping.",
+    "style_default": "landlord",
+    "label_paid": "Landlord or property manager",
+    "label_from": "Received from (tenant)",
+    "label_for": "Rental property address",
+    "label_period": "Rent period covered",
+    "label_balance": "Remaining balance, if any",
+    "related_links": [
+      {
+        "href": "/rent-receipt-template",
+        "label": "Rent receipt template — compare all five styles"
+      },
+      {
+        "href": "/printable-rent-receipt",
+        "label": "Printable rent receipt — cut lines and page margins"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Should the landlord or the tenant sign a rent receipt?",
+        "a": "The person who received the money signs it. For a landlord rent receipt that is the landlord, property manager or letting agent who collected the rent — not the tenant. Print the receipt, sign by hand and give the tenant a copy."
+      },
+      {
+        "q": "What should a landlord write as the payment method?",
+        "a": "Record how the money actually arrived: bank transfer, cash, check, card, money order or payment app such as Zelle or Venmo. If a check has a number you want to find later, add it in the note."
+      },
+      {
+        "q": "Should I issue a separate receipt for a security deposit?",
+        "a": "A deposit is not rent. If rent and a deposit are paid in the same transfer, print separate receipts or explain the split in the note so the rent period and deposit amount are not confused later."
+      },
+      {
+        "q": "How long should a landlord keep rent receipts?",
+        "a": "Keep receipts at least as long as you keep tax and tenancy records where you live, because retention rules vary by jurisdiction. A numbered receipt for each payment and a monthly PDF folder make year-end totals easy to reconcile."
+      },
+      {
+        "q": "Can I use this landlord receipt for several properties?",
+        "a": "Yes. Each receipt records the property address and unit, and the saved form fields stay in this browser so you can review and edit them. Clear the fields before starting a receipt for a different tenant so one tenant's details do not carry over."
+      }
+    ]
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 0,
+  "created_at": 1797265377618,
+  "updated_at": 1797265377618,
+  "noindex": false,
+  "tool": "receipt",
+  "content_updated_at": 1797265377618
+}
+---
+A landlord rent receipt does more than say "rent received". It creates a dated record of who paid, for which property, for which period and by what method — the facts that matter when a tenant asks for proof of payment, when you prepare your tax return, or when a disagreement starts months later. This page opens the generator in the Landlord style: boxed fields, a clear copy banner and a dedicated signature area, all filled from the same form.
+
+You do not need an account or a subscription. Type the details, print or save the receipt as a PDF, sign it and give one copy to the tenant while keeping the other for your own records. The Landlord layout is one of five free styles; switching styles above the preview leaves the entered details untouched.
+
+## Why a landlord should give a receipt for every payment
+
+When rent arrives by bank transfer, it is tempting to rely on the bank statement as proof. A statement shows that money moved; it does not always show what the money was for. A receipt connects the payment to a specific unit and rent period, which is exactly what is missing in most disputes.
+
+- **Cash payments.** Cash leaves no trail at all. A signed receipt is the only record either side has.
+- **Partial payments.** Recording the date, amount and remaining balance prevents a partial payment from later being treated as full payment.
+- **Tax records.** Rent is income. A numbered receipt for each payment makes the year's total easier to explain and reconcile.
+- **End of tenancy.** Tenants often need proof that rent was paid on time for a loan, housing program, visa or reference. A folder of receipts answers that request quickly.
+- **Move-in and deposits.** If you receive first month's rent and a security deposit together, issue a receipt that says what each sum covers.
+
+## What a landlord receipt should show
+
+The generator asks for the same core fields on every page, and the Landlord style lays them out for a property file:
+
+| Field | What to write |
+| --- | --- |
+| Receipt number | A unique number per payment, such as `RR-202612-0143`. Use it to find the matching entry in your records |
+| Date received | The day the money actually arrived — not the first day of the month |
+| Paid to | Your name or the managing agent's name; include the agency if an agent collects |
+| Received from | The tenant's full name as it appears on the lease. If a guarantor or housemate paid, name them too |
+| Rental property address | Full address including unit or apartment number. Essential if you own more than one property |
+| Rent period covered | The month or date range the payment covers, e.g. `December 2026` or `1–31 Dec 2026` |
+| Payment method | Bank transfer, cash, check, card, money order or payment app |
+| Amount paid | Figures, with the currency selected correctly |
+| Remaining balance | Only when the payment is partial. Leave blank when the period is paid in full |
+| Signature | Signed by the person who actually received the money, after printing |
+
+## Payment method and rent period: get both right
+
+The **payment method** explains why a receipt may not match a bank description exactly. A check is easier to trace when the check number is written in the note; a cash payment has no paper trail beyond this receipt; a Zelle, Venmo or cash app transfer should say so plainly. If a tenant pays through a platform that charges a fee, record what you actually received rather than the amount the tenant tapped on their phone, and add a short note if the difference matters.
+
+The **rent period** is separate from the **date received**. Tenants often pay on the 28th for the following month, or a few days late. The date matters for a late-payment question; the period matters for knowing which month the money covers. The receipt shows both, which stops either date being stretched to mean something else later.
+
+## Signatures, copies and retention
+
+Only the person who received the money should sign the receipt. If you use a property manager or letting agent, the agent signs on behalf of the owner and the receipt should name the agency. The tenant does not usually sign a rent receipt because the signature is proof that the landlord received payment — not proof that the tenant paid.
+
+Print two copies when both sides want a signed version. Give the tenant one and keep the other in a file named by property and month. If you collect rent from several units, keep the receipt numbers in one sequence so a missing number is immediately obvious. How long you keep records depends on where you live and your tax rules; a safe habit is to keep rent receipts at least as long as you keep tax and tenancy records. Check your local requirements rather than assuming the same rule applies everywhere.
+
+The generator saves your entries in this browser only, so next month's receipt starts with the previous details ready to review. That data is not uploaded and no account is created. Clear the fields before printing a different property so one tenant's details do not carry into another's receipt.
+
+## Handling deposits and partial payments
+
+A security deposit is not rent. If you receive rent and a deposit in the same transfer, print separate receipts or state clearly in the note how the total is split. For a partial payment, fill in the **Remaining balance** field before printing. A receipt that shows a partial amount without a balance can look like the rent was paid in full.
+
+If you need a printable sheet with cut lines and A4/Letter margins instead of the boxed landlord copy, use the [printable rent receipt](/printable-rent-receipt) page. To compare every style in one place, open the [rent receipt template overview](/rent-receipt-template). The main [rent receipt generator](/) has the same form and a style switcher if you want to change layout after typing.
+
+
+===== FILE: pages/printable-rent-receipt.md =====
+
+---
+{
+  "id": "p_2v6p0n5r655p24",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "tool",
+  "path": "/printable-rent-receipt",
+  "title": "Printable Rent Receipt – Free Blank & Simple Form to Print",
+  "description": "Make a free printable rent receipt in your browser. Use the Printable layout for clean Letter or A4 printing, or print a blank rent receipt by hand. No sign-up.",
+  "template": "receipt-page.html",
+  "content": {
+    "eyebrow": "Printable layout · Free · No sign-up",
+    "h1": "Printable Rent Receipt",
+    "lede": "Print a clean rent receipt on Letter or A4 with cut lines and proper margins. The generator opens in the Printable style — switch layouts any time without retyping a single field.",
+    "style_default": "printable",
+    "label_paid": "Paid to (landlord / property manager)",
+    "label_from": "Received from (tenant)",
+    "label_for": "Rental property address",
+    "label_period": "Rent period covered",
+    "label_balance": "Remaining balance, if any",
+    "related_links": [
+      {
+        "href": "/rent-receipt-template",
+        "label": "Rent receipt template — compare all five styles"
+      },
+      {
+        "href": "/landlord-rent-receipt",
+        "label": "Landlord rent receipt — payment record for landlords"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I print this rent receipt on Letter and A4 paper?",
+        "a": "Yes. The Printable style is laid out with wide margins and a dashed cut line so it fits standard US Letter and A4 sheets. Print at 100% (Actual size) and choose your printer or Save as PDF."
+      },
+      {
+        "q": "Is there a blank rent receipt I can fill in by hand?",
+        "a": "Yes. Use the blank template on the rent receipt template page, or clear the fields in the generator before printing. Empty fields print as dashes, so a sheet printed from the generator cannot be mistaken for a completed receipt."
+      },
+      {
+        "q": "What is the difference between a printable rent receipt and a simple rent receipt?",
+        "a": "A printable rent receipt focuses on paper layout such as margins and cut lines, while a simple rent receipt is about having only the essential fields. This page gives you both: the Printable style for cutting and margins, and the Classic style for the simplest black-and-white layout."
+      },
+      {
+        "q": "Will the dashed cut line show on my printer?",
+        "a": "The dashed border is inside the page's printable area, so it normally prints. If your printer has an unusually wide unprintable edge and clips it, choose Fit to page in the print dialog or switch to the Classic style."
+      },
+      {
+        "q": "Is the printable rent receipt free and does it need an account?",
+        "a": "It is free, there is no sign-up and there is no watermark or limit. Everything you type stays in your browser, so the receipt can be printed without creating an account."
+      }
+    ]
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 0,
+  "created_at": 1797265374645,
+  "updated_at": 1797265374645,
+  "noindex": false,
+  "tool": "receipt",
+  "content_updated_at": 1797265374645
+}
+---
+A printable rent receipt is only useful if it comes out of the printer cleanly. This page opens the generator in the Printable style automatically: a dashed cut line frames the receipt, the layout leaves wide margins on every side, and the type is sized so it stays inside the printable area of a standard Letter or A4 sheet. Type your details into the form and the preview updates as you go; press **Print / save as PDF** when the receipt is ready.
+
+The Printable style is one of five free layouts in the generator. You can switch to Classic, Landlord, Thermal or Ledger with the style buttons above the preview at any time — switching changes only the preview and print layout, never the names, dates, amounts or notes you already typed.
+
+## What makes a receipt easy to print
+
+A receipt that looks fine on screen can still print badly. Three things matter more than decoration:
+
+- **Safe margins.** Most home printers cannot print to the very edge of the page. The Printable layout keeps every field and line well inside the page with a consistent margin, so nothing is clipped.
+- **A clear cut line.** When a landlord or tenant wants to trim the receipt down to size, the dashed border shows where to cut without touching the text.
+- **Strong contrast.** Black text on white paper prints sharply on laser and inkjet printers, including older black-and-white models. The Printable style keeps lines, labels and values in solid dark ink instead of pale greys.
+
+Print at **100% (Actual size)** in your browser's print dialog. If you choose "Fit to page", the margins and cut line still print, but the receipt may be scaled slightly smaller than you expect. Pick **Save as PDF** in the same dialog if you want a digital copy to email, text or attach to a tenancy file.
+
+## Printable rent receipt, blank rent receipt or simple rent receipt?
+
+People use three phrases for nearly the same document, and it helps to know which one fits the job in front of you:
+
+1. **Printable rent receipt** — a completed receipt laid out for paper. Use it when a payment has already been made and you want a clean copy to hand over, sign and file. That is what the generator on this page produces.
+2. **Blank rent receipt** — an empty form printed ahead of time and filled in by hand. If you keep a receipt book or collect rent in person, print a blank copy and write the details at the door. Clear the fields in the generator before printing, or use the blank text template on the [rent receipt template page](/rent-receipt-template). The generator shows dashes for empty values, which makes it obvious the sheet is not a completed receipt.
+3. **Simple rent receipt** — a receipt with only the essential lines: who paid, who received the money, the property, the period, the amount and a signature. If you want the least possible fuss, switch this page to the **Classic** style, which is the simplest black-and-white layout in the generator.
+
+All three are records of a real payment. None of them needs a logo, an account number or a template from a stationery shop. What matters is that the finished page identifies both parties, the property, the rent period, the amount, the date received and the person who received the money.
+
+## How to fill in this printable receipt
+
+1. Enter the landlord or property manager under **Paid to**, and the tenant under **Received from**. If someone paid on the tenant's behalf, put both names.
+2. Add the rental address including the unit number.
+3. Enter the amount in figures and select the currency. The symbol is added for you.
+4. Check the **Date received** and **Rent period covered**. They default to today and this month, so you only need to change them when you are recording an older payment.
+5. Choose the payment method and add a remaining balance if the payment was partial. Leave the balance empty when the rent is paid in full.
+6. Add an optional note, then press **Print / save as PDF**.
+
+The receipt number is generated automatically. Everything you type is saved in this browser only, so next month's receipt is quicker to prepare. Nothing is sent to a server, and there is no sign-up, no watermark and no limit on how many receipts you print.
+
+## Printing tips for Letter and A4
+
+| Setting | What to choose |
+| --- | --- |
+| Paper size | US Letter (8.5 × 11 in) or A4 (210 × 297 mm), whichever your printer holds |
+| Scale | 100% / Actual size for correct margins |
+| Margins | Default printer margins are fine — the layout already includes its own safe margin |
+| Color | Black and white is all you need; the Printable style does not rely on color |
+| Copies | Print two if both landlord and tenant want a signed copy |
+
+If your printer has a large unprintable border and the dashed cut line is clipped, choose "Fit to page" or switch to the Classic style, which has a simpler edge. For a wider record with boxed fields and a landlord banner, try the [landlord rent receipt](/landlord-rent-receipt) layout with the same form; the fields do not change when you move between pages or styles.
+
+## Before you hand the receipt over
+
+Check the spelling of both names, the unit number, the amount and the rent period against the payment itself. Sign the receipt by hand on the signature line after printing — a printed name is not a signature. If the payment was cash, make sure the date and amount are on the paper before the person leaves. Keep one copy for your records and give the other to the payer. A folder of PDFs named by month and property is enough for most landlords; keep receipts at least as long as you keep tax records.
+
+Need a different look or a printable form for a landlord's file? Compare all five layouts on the [rent receipt template overview](/rent-receipt-template), or open the [rent receipt generator](/) to switch styles.
+
+
+===== FILE: pages/privacy.md =====
+
+---
+{
+  "id": "p_0h2410341p5s3y",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "legal",
+  "path": "/privacy",
+  "title": "Privacy Policy – Nothing You Type Leaves Your Browser",
+  "description": "How this site handles your data: the receipt generator runs entirely in your browser, nothing you type is uploaded, and no account is required.",
+  "template": "page.html",
+  "content": {
+    "eyebrow": "Privacy",
+    "h1": "Privacy Policy",
+    "lede": "The tools on this site run entirely in your browser. Nothing you type is uploaded, and there is no account to create.",
+    "updated": "December 14, 2026"
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253467819,
+  "updated_at": 1797262855383,
+  "noindex": false,
+  "tool": "",
+  "content_updated_at": 1797262855383
+}
+---
+This page explains what happens to the information you type into the tools on this site. The short version: it stays in your browser and is never sent anywhere.
+
+## What we do not collect
+
+- No account and no sign-up, so there is no name, email or password stored for you.
+- No upload of what you type. The receipt preview is built inside your browser by a script; the values never leave your device and never reach a server.
+- No receipt data, tenant names, addresses or payment amounts are stored on the server that hosts this site.
+
+## What is stored, and where
+
+Two kinds of data stay on your device:
+
+- What you type into a generator (names, addresses, amounts, dates and notes) is saved in your browser's local storage under the key `por-receipt-v1`, so that next month's receipt takes seconds instead of starting from blank. It lives on your device, is readable only by this site in this browser, and is not sent to the site's server.
+- A random visitor ID for the page-view statistics described below is kept in your browser's session storage under the key `gf_pvid`. It is cleared when you close the tab.
+
+The **Reset** button clears the text fields, and clearing your browser's site data removes the stored copies completely. We cannot read them, back them up or restore them.
+
+## Third parties
+
+- Hosting and content delivery run on Cloudflare, which keeps server-level access logs (IP address, requested page, user agent) for security and capacity purposes, as on any website.
+- Fonts are served by Google Fonts, which receives the standard request data (IP address, browser) when the page loads.
+
+## Cookies and tracking
+
+No advertising cookies and no cross-site tracking pixels. This site does use its hosting platform's built-in page-view statistics: the random per-session ID and page-view events (page address, referrer, browser and device details) are sent to the site's own hosting platform so the owner can see which pages are visited. No account identity is attached because there are no accounts, and no payment provider or advertising network is connected to this site. If either is added, this page will say so before it starts.
+
+## Your responsibilities
+
+The tools here are for recording real transactions. Do not enter another person's private information that you have no right to hold, and do not use a generated document to misrepresent a payment.
+
+## Changes
+
+If the way this site handles data changes, this page will be updated and the date below will change. The current version reflects the site as published.
+
+
+===== FILE: pages/proof-of-rent-payment.md =====
+
+---
+{
+  "id": "p_5x631c2j2z1k4w",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "tool",
+  "path": "/proof-of-rent-payment",
+  "title": "Proof of Rent Payment – Free Printable Receipt and Letter",
+  "description": "Create proof of rent payment for a lender, housing agency, visa or university: a signed rent receipt or letter with address, period and amount.",
+  "template": "tool.html",
+  "content": {
+    "defaults": {
+      "amount": "1850.00",
+      "landlord": "Dana Whitfield",
+      "property": "1420 Maple Street, Apt 3B, Columbus, OH 43201",
+      "tenant": "Jordan Alvarez"
+    },
+    "eyebrow": "For lenders, agencies and applications",
+    "faq": [
+      {
+        "a": "A document confirming how much rent was paid, for which address and over which period, signed by whoever received the money. It can be a receipt or a short letter — whoever asked should tell you which they need.",
+        "q": "What counts as proof of rent payment?"
+      },
+      {
+        "a": "Usually the last three to twelve months. Lenders tend to ask for three to six; assistance programs sometimes want the full period they are covering. Ask the requestor how many, then generate one receipt per month.",
+        "q": "How many months should it cover?"
+      },
+      {
+        "a": "It is much weaker on its own. A bank statement proves money moved but not what it was for. A signed landlord letter plus matching statements is the combination that gets accepted.",
+        "q": "Is a bank statement enough on its own?"
+      },
+      {
+        "a": "Yes — generate the receipt and fill it in yourself, but the signature has to come from the landlord or agent. If they refuse to sign, keep your own record of the receipt plus the matching transfer.",
+        "q": "What if my landlord will not provide one?"
+      },
+      {
+        "a": "Yes. Fill in all the months, generate a receipt for each, number them in sequence and hand over the set. Include the landlord's contact details so the recipient can verify.",
+        "q": "Can I use this for several months at once?"
+      }
+    ],
+    "h1": "Proof of Rent Payment",
+    "lede": "Make a signed, dated record of the rent you paid — for a mortgage application, a housing program, a visa file or a university. Print it or save it as a PDF."
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253416648,
+  "updated_at": 1797253528372,
+  "noindex": false,
+  "tool": "receipt",
+  "content_updated_at": 1797253416648
+}
+---
+A proof of rent payment is a short letter or receipt that confirms how much rent was paid, for which address, and over what period. Tenants rarely want one until someone official asks for it — and then they need it quickly.
+
+This page gives you both: a fillable rent receipt you can print or save as PDF, and the wording for a short letter when the person asking wants prose rather than a receipt.
+
+## Who asks for proof of rent payment
+
+- **Mortgage and loan underwriters.** Lenders verifying housing costs want the last few months, not one — expect to supply a receipt or bank statement per month.
+- **Rental assistance and housing programs.** Caseworkers typically want a signed receipt per payment, with the landlord's details on it.
+- **Visa, residency and immigration applications.** Many applications ask you to evidence your address and your housing costs.
+- **Universities and schools.** Confirming a student's term-time address often requires a landlord-issued document.
+- **Employers verifying an address**, or a relocation or housing allowance claim.
+- **A guarantor or co-signer** who wants evidence that the rent is actually being paid.
+
+## What the document has to show
+
+1. The full rental address, including unit number.
+2. The tenant's name exactly as it appears on the lease.
+3. The landlord's or agent's name, and a way to contact them.
+4. The amount paid and the currency.
+5. The period the payment covers — a month, usually.
+6. The date the payment was received.
+7. A signature from whoever received the money.
+
+If the person asking is a lender or an agency, ask them one question before you write anything: do they want a receipt or a letter, and how many months. That single question saves a second round trip.
+
+## Writing the letter
+
+If you need prose instead of a receipt, this is the shape that gets accepted:
+
+> **Proof of rent payment**
+> I, [landlord name], confirm that [tenant name] has paid rent for the property at [address, unit] for the following periods:
+> [month] — [amount]
+> [month] — [amount]
+> Payments were received by [method] on the dates shown above. The current monthly rent is [amount] and the account is up to date as of [date].
+> [Signature] · [Landlord name, phone, email] · [Date]
+
+Three things make the difference between a letter that is accepted and one that is bounced: the contact details, so the recipient can verify it; a per-month breakdown instead of one total; and a signature. A letter without a phone number or email looks unverifiable and often is treated that way.
+
+## Using the generator on this page
+
+1. Enter the landlord or agent under **Received by** and the tenant under **Received from**.
+2. Put the full rental address in the property field.
+3. Enter the amount and set the period that payment covers.
+4. Set the date the money was received — for a document going to a lender, this is the date they will cross-check against the bank statement.
+5. Print or save as PDF, then get it signed.
+
+If you need several months, generate one per month with a sequential receipt number and hand them over as a set. A single receipt covering six months is weaker than six dated receipts.
+
+
+===== FILE: pages/receipt-generator.md =====
+
+---
+{
+  "id": "p_6d326r1g4d730y",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "tool",
+  "path": "/receipt-generator",
+  "title": "Receipt Generator – Free Printable Receipt Maker, No Login",
+  "description": "Free receipt generator for services, goods and cash payments: add payer, payee, amount and date, then print or save a clean PDF. No login, no watermark.",
+  "template": "tool-generic.html",
+  "content": {
+    "defaults": {
+      "amount": "640.00",
+      "landlord": "Ridgeway Plumbing",
+      "property": "Bathroom re-pipe, parts and labour",
+      "tenant": "Marissa Chen"
+    },
+    "eyebrow": "Free · No sign-up · Nothing uploaded",
+    "faq": [
+      {
+        "a": "A free in-browser tool. Fill in the form, press Print / save as PDF, and you get a clean receipt with no watermark. There is no account and no charge.",
+        "q": "What is this receipt generator?"
+      },
+      {
+        "a": "No. If you paid for something and want a record, ask the person or business who received the money to issue one — they can generate it here in a minute and sign it. A receipt signed by the payer proves much less.",
+        "q": "Can I write a receipt for something I paid for myself?"
+      },
+      {
+        "a": "No. An invoice asks for money before it arrives; a receipt confirms it arrived. If your client needs to file the payment, they want the receipt, and if they still owe you, they want the invoice first.",
+        "q": "Is a receipt the same as an invoice?"
+      },
+      {
+        "a": "Yes, and that is very common for freelancers and small businesses. Keep them numbered in sequence so you can match a stack of receipts to your bank deposits at the end of the year.",
+        "q": "Do I have to be a registered business to issue a receipt?"
+      },
+      {
+        "a": "Nothing. The preview is built in your browser and no data is uploaded. That is also why your entries are still there when you come back — they are saved locally on this device only.",
+        "q": "Where is my data stored?"
+      },
+      {
+        "a": "USD, GBP, EUR, CAD and AUD. For anything else, write the currency code next to the amount by hand before signing.",
+        "q": "Which currencies does it support?"
+      }
+    ],
+    "h1": "Free Receipt Generator",
+    "lede": "Write a numbered, dated receipt for any real payment — services, goods, cash jobs — and print or save it as a PDF. No login, no watermark, nothing uploaded."
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253416580,
+  "updated_at": 1797253528342,
+  "noindex": false,
+  "tool": "receipt",
+  "content_updated_at": 1797253416580
+}
+---
+A receipt answers one question: who paid whom, how much, when and for what. That is all it needs to do — but leaving any of those five out is what turns a receipt into something a client, a tax preparer or a small-claims judge will not accept.
+
+This page builds one in the browser. There is no account, no watermark and no limit on the number you make, and the receipt is written for real payments only — money that actually arrived for work that was actually done.
+
+## Who ends up needing one
+
+- **Tradespeople and contractors** taking a deposit or final payment in cash or by transfer.
+- **Freelancers and consultants** paid by a client who needs a paper trail for their own accounting.
+- **Small shops and market sellers** who are not set up to issue formal invoices.
+- **Babysitters, cleaners, gardeners and movers** paid directly by a household — the payer often needs the receipt for a dependent-care or expense claim.
+- **Anyone selling a used item** — a car, a laptop, furniture — where both sides want the sale recorded.
+- **Landlords** collecting rent; a rent-specific version with the period and property fields does that job better.
+
+## What separates a usable receipt from a note
+
+| Element | Why it is there |
+| --- | --- |
+| Receipt number | Lets you match the paper to your own records months later |
+| Date received | The day the money landed |
+| Full names, both sides | "M. Chen" is not enough if the receipt ends up in someone's tax file |
+| Description of what was paid for | "Consulting" is weak; "website copy for five product pages, delivered 12 Nov" is not |
+| Amount in figures | One number, no ambiguity |
+| Payment method | Explains why a bank statement does or does not match |
+| Amount still owed | Turns a partial payment into a documented partial payment |
+| Signature | What a third party will look for |
+
+## Using this generator
+
+1. Enter who was paid and who paid. The business name goes in **Paid to**; the client or buyer in **Received from**.
+2. Describe the work or goods in **What was paid for** — be specific enough that a stranger could tell what the payment bought.
+3. Type the amount as a plain number. The currency symbol is added for you, and you can switch between USD, GBP, EUR, CAD and AUD.
+4. Set the date the money was received, and the work period if the job ran over more than a day.
+5. Add the amount still owed if it was a deposit, or a note such as "paid in full".
+6. Press **Print / save as PDF**, then choose *Save as PDF* in the print dialog. The file is what you email or hand over.
+
+The receipt number is generated automatically, and the fields are remembered in your browser, so repeat clients take a few seconds the second time. Nothing is uploaded anywhere.
+
+## Receipt or invoice — which one
+
+An invoice asks for money. A receipt confirms money arrived. They are not interchangeable, and issuing one when the other is expected causes real accounting problems: a client who asked for an invoice cannot file your receipt as a payable, and a payer who wanted a receipt will not accept an invoice as proof of payment.
+
+The order is usually invoice first, then receipt once it is paid. If you only ever issue documents after payment — a cleaner paid in cash each week, a market stall — you never need invoices at all, just a steady supply of receipts.
+
+
+===== FILE: pages/rent-receipt-template.md =====
+
+---
+{
+  "id": "p_4s453x126w5r51",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "page",
+  "path": "/rent-receipt-template",
+  "title": "Rent Receipt Template – Free Printable Blank Form",
+  "description": "Five free rent receipt templates — Classic, Printable, Landlord, Thermal and Ledger. Preview each layout and pick one to fill in, print or save as PDF.",
+  "template": "rent-receipt-templates.html",
+  "content": {
+    "eyebrow": "Five styles · Compare and choose",
+    "h1": "Rent Receipt Template",
+    "lede": "Five rent receipt templates in one place: a plain Classic receipt, a print-ready Printable sheet, a Landlord copy, a Thermal till receipt and a Ledger book layout. Preview each one and pick the layout that fits how you collect rent.",
+    "style_cards": [
+      {
+        "key": "classic",
+        "name": "Classic",
+        "tag": "Simple black-and-white",
+        "desc": "A minimal receipt with a flat field list, one amount line and a signature line. Good for everyday proof of payment and quick printouts.",
+        "href": "/",
+        "link_text": "Open the generator (Classic is default)"
+      },
+      {
+        "key": "printable",
+        "name": "Printable",
+        "tag": "Cut lines and page margins",
+        "desc": "A print-ready sheet with a dashed cut line and wide margins for Letter or A4 paper, so nothing clips at the printer edge.",
+        "href": "/printable-rent-receipt",
+        "link_text": "Open printable rent receipt"
+      },
+      {
+        "key": "landlord",
+        "name": "Landlord",
+        "tag": "Boxed copy for the property file",
+        "desc": "A landlord-focused layout with a copy banner, highlighted amount box and framed signature area for tax and tenancy records.",
+        "href": "/landlord-rent-receipt",
+        "link_text": "Open landlord rent receipt"
+      },
+      {
+        "key": "thermal",
+        "name": "Thermal",
+        "tag": "Narrow till-receipt style",
+        "desc": "A compact monospaced receipt with dashed separators and a decorative barcode, like a shop till printout.",
+        "href": "/",
+        "link_text": "Open the generator and choose Thermal"
+      },
+      {
+        "key": "ledger",
+        "name": "Ledger",
+        "tag": "Ruled bookkeeping lines",
+        "desc": "A ledger-paper look with blue ruled lines, a ledger-copy label and a stamp slot for handwritten bookkeeping.",
+        "href": "/",
+        "link_text": "Open the generator and choose Ledger"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are these rent receipt templates free to use?",
+        "a": "Yes. All five styles are free, with no sign-up, no watermark and no limit on how many receipts you print. What you type stays in your browser and is not uploaded."
+      },
+      {
+        "q": "Can I switch the template style after typing my details?",
+        "a": "Yes. The styles share one form. Choose Classic, Printable, Landlord, Thermal or Ledger from the style buttons above the preview and the layout changes while the fields you filled in stay exactly as they are."
+      },
+      {
+        "q": "Which rent receipt template is best for printing?",
+        "a": "The Printable style is designed for Letter and A4 printing, with wide margins and a dashed cut line. Classic also prints cleanly if you want a plain black-and-white receipt with no decoration."
+      },
+      {
+        "q": "What is the difference between a rent receipt template and a blank receipt?",
+        "a": "A template is the layout and wording you use, while a blank receipt is an empty copy you print ahead of time and fill in by hand. On the rent receipt template page you get both a blank text version and online templates that fill in the fields for you."
+      },
+      {
+        "q": "Do I need a different template for each tenant or property?",
+        "a": "No. The form records the names, address and rent period on each receipt, so you can reuse the same template every month. Just check or clear the saved fields before printing for another tenant or unit."
+      }
+    ]
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253445907,
+  "updated_at": 1797265380924,
+  "noindex": false,
+  "tool": "",
+  "content_updated_at": 1797265380924
+}
+---
+A rent receipt template gives you a ready-made wording for recording a rent payment, so neither side has to remember which details to include. This page lays out five free templates that all use the same online form but print in different styles: Classic, Printable, Landlord, Thermal and Ledger. Pick the look that fits how you collect rent, type your details once and print or save a PDF.
+
+All five are free, need no sign-up and keep what you type in your browser rather than on a server. You can switch styles while the form is filled in — only the preview and print layout change, not the names, dates, amounts or notes you entered.
+
+## The five rent receipt templates compared
+
+**Classic** is a minimal black-and-white receipt. It has a simple title, flat list of fields, the amount and one signature line. Use it for everyday rent payments, email attachments and quick printouts when you do not need a special layout.
+
+**Printable** adds a dashed cut line and generous page margins designed for Letter or A4 printing. The border shows where to trim the receipt and the margins keep text away from the edge of the page. Open the dedicated [printable rent receipt](/printable-rent-receipt) page to start with this style already selected.
+
+**Landlord** puts the receipt into a boxed copy aimed at the landlord's file: a colored banner, highlighted amount box and a framed signature area. It is useful for property managers and landlords who keep paper receipts for tax records or hand tenants a formal-looking copy. The dedicated [landlord rent receipt](/landlord-rent-receipt) page opens with this style preset and explains the landlord-side details.
+
+**Thermal** mimics a till receipt: narrow width, monospaced type, dashed separators and a decorative barcode. Choose it when you want a compact receipt that looks like a shop printout, or when you print on a narrow roll printer.
+
+**Ledger** looks like a ruled accounting page, with blue horizontal lines, a ledger-copy label and a dashed stamp slot for a rubber stamp. It suits bookkeeping habits where receipts are stamped and filed in a ledger.
+
+| Template | Best for | Print layout |
+| --- | --- | --- |
+| Classic | Simple everyday proof of payment | Plain black and white |
+| Printable | Letter/A4 printing and cutting | Dashed cut line, wide margins |
+| Landlord | Property file, tax records, formal copy | Boxed fields, signature panel |
+| Thermal | Compact till-style receipt | Narrow, monospaced, barcode decoration |
+| Ledger | Stamped bookkeeping records | Ruled blue lines, stamp slot |
+
+## What every rent receipt template must include
+
+Whichever style you print, the information is the same. A template is only a layout — the fields below are what make the document useful later:
+
+- **Receipt number** so each payment can be identified without confusion.
+- **Date received**, meaning the day the money arrived.
+- **Payer and payee names**: tenant and landlord or property manager.
+- **Rental property address**, including the unit number.
+- **Rent period covered**, separate from the date received.
+- **Amount paid** in figures with the correct currency.
+- **Payment method** such as bank transfer, cash, check or payment app.
+- **Remaining balance** when the payment is partial.
+- **Signature line** for the person receiving the money.
+
+If a field does not apply, leave it blank rather than writing "N/A" everywhere. On a partial payment, always show the balance; on a full payment, leave the balance empty. Both habits make the receipt easier to read at a glance.
+
+## How to choose the right template
+
+Start with how the receipt will be used. If you are printing at home on Letter or A4 and want clean edges, choose Printable. If you are a landlord keeping a formal record for each unit, choose Landlord. If you want the simplest possible document, Classic is the quickest to read. Thermal and Ledger are stylistic choices for people who like the look of a till receipt or a bookkeeping ledger; the legal information and fields are identical.
+
+You can also mix styles over time. A tenant might print a Classic receipt for a bank transfer, while the landlord prints a Landlord copy for the tax folder. Because every style comes from the same form, you do not need to retype the details to change layouts. Open the [rent receipt generator](/) to switch between all five styles while the form is open.
+
+## Using a template without starting from scratch
+
+Templates only save time if they remove typing as well as guesswork. The generator remembers your entries in this browser, generates a receipt number and formats the amount and long date for you. Next month you open the page, check the date and period, update the amount if it changed, and print. The receipt number stays unique because a new one is suggested each time.
+
+Nothing is uploaded: the preview is built locally by a script, and the saved values live in your own browser. Clearing your browser data removes them. That is also why there is no account to create and no limit on how many receipts you make.
+
+## Printing, signing and keeping copies
+
+Print at 100% for accurate margins on the Printable style; for the other styles the preview is already sized for a normal page. Sign by hand after printing, give one copy to the payer and keep one for your records. Store receipts by month and property, and keep them at least as long as you keep tax and tenancy records in your jurisdiction. For a compact record of a single payment, the receipt and the matching bank line or cash note are stronger together than either alone.
+
+Ready to try a layout? Open the [printable rent receipt](/printable-rent-receipt) or [landlord rent receipt](/landlord-rent-receipt) page, or start with the [rent receipt generator](/) and pick any style from the selector above the preview.
+
+
+===== FILE: pages/rental-application-form.md =====
+
+---
+{
+  "id": "p_4014645m0j335e",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "page",
+  "path": "/rental-application-form",
+  "title": "Rental Application Form – Free Printable Template",
+  "description": "Free printable rental application form: identity, income, rental history and screening consent, plus the fair housing questions to leave off.",
+  "template": "page.html",
+  "content": {
+    "eyebrow": "Printable · No sign-up",
+    "faq": [
+      {
+        "a": "Name and contact details, current address, move-in date, occupancy, pets, employment and income, previous landlord reference, and a signed consent for a credit and background check. Anything about protected characteristics does not belong on the form.",
+        "q": "What should a rental application form ask for?"
+      },
+      {
+        "a": "Across the US, three to five years is common; many landlords keep rejected applications for a shorter period than accepted ones. Because state rules differ, check what applies where the property is before you throw anything away.",
+        "q": "How long should I keep applications?"
+      },
+      {
+        "a": "It is a screening tool, not proof of anything. Verify income with pay stubs or an employer call, and verify the rental history with the previous landlord — the form only tells you who to call.",
+        "q": "Is asking for income and a credit check allowed?"
+      },
+      {
+        "a": "It varies by state and city, and several places cap or restrict them. Many landlords simply do not charge one, which avoids the argument entirely. Check your local rules before setting a fee.",
+        "q": "Can I charge an application fee?"
+      },
+      {
+        "a": "There is no rule about paper versus digital, but consistency matters: use the same form, apply the same standard, and keep the same records for everyone who applies.",
+        "q": "Does the form have to be on paper?"
+      }
+    ],
+    "h1": "Rental Application Form",
+    "lede": "A printable rental application that asks for the screening facts a landlord actually needs — and explains which questions to leave off, and why."
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253445926,
+  "updated_at": 1797253528540,
+  "noindex": false,
+  "tool": "",
+  "content_updated_at": 1797253445926
+}
+---
+A rental application form collects the handful of facts a landlord needs to decide whether to hand over the keys: who you are, what you earn, where you have rented before and who will vouch for you. Most applications in the US also authorise a background and credit check.
+
+The form below covers exactly that, and nothing more. Print it, fill it in, sign it — or ask the prospective tenant to complete it by hand and hand it back.
+
+<div class="cta-row"><button class="btn btn-primary" type="button" data-print>Print this application form</button></div>
+
+## What belongs on the form, and what does not
+
+<div class="form-sheet">
+  <table>
+    <tr><th>Applicant's full name</th><td>As it appears on their ID</td></tr>
+    <tr><th>Current address</th><td>Street, unit, city, state, ZIP</td></tr>
+    <tr><th>Phone and email</th><td>Both — email is where notices go</td></tr>
+    <tr><th>Proposed move-in date</th><td>And the lease term they want</td></tr>
+    <tr><th>Number of occupants</th><td>Adults and children, and names if asked</td></tr>
+    <tr><th>Pets</th><td>Type, breed, weight — not a breed label alone</td></tr>
+    <tr><th>Current employer and job title</th><td>Plus how long there</td></tr>
+    <tr><th>Monthly income before tax</th><td>Figures; proof follows separately</td></tr>
+    <tr><th>Previous landlord and phone</th><td>The reference that gets called</td></tr>
+    <tr><th>Reason for moving</th><td>A line is enough</td></tr>
+    <tr><th>Consent to a credit and background check</th><td>Signature and date</td></tr>
+    <tr><th>Applicant signature</th><td>And the date</td></tr>
+  </table>
+  <p class="form-note">Print this page and write in the answers, or copy these rows into your own form.</p>
+</div>
+
+## Where landlords get into trouble
+
+Screening rules are the part of renting that is easiest to get wrong, and the expensive mistakes are not about the form itself — they are about what is asked and how the answers are used.
+
+- **Do not ask about family status, marital status, pregnancy, disability, national origin, religion or race.** In the US, federal fair housing law applies to most rentals; many states add more protected categories.
+- **Do not set income or credit rules informally.** Many jurisdictions require you to apply the same written standard to every applicant. Write the standard down before you take the first application.
+- **Do not screen selectively.** If you run a credit check on one applicant and not on another, that difference itself becomes the evidence.
+- **Keep the applications.** Whether you accept or reject, keep what was submitted and what you told the applicant, and for how long. If a complaint ever arrives, that file is your defence.
+- **Charge application fees carefully.** Rules on fees and refunds vary widely by state and city.
+
+This page is not legal advice, and local rules genuinely differ. If you rent out more than one unit, get your application form and screening criteria reviewed once by a lawyer who works in your state — it is a one-hour cost that prevents a much larger one.
+
+## Once the application is in
+
+1. Check that every field is filled in and the consent is signed — an unsigned credit consent stops the process.
+2. Call the previous landlord and the employer. Confirm dates and amounts, nothing more.
+3. Compare the numbers against your written standard, not against your impression of the person.
+4. Tell the applicant the outcome in writing, and keep a copy of what you sent.
+5. Take the deposit and first month only through a documented method, and issue a receipt for it — a [rent receipt](/receipt-generator) works for the deposit, and the [rent receipt generator](/rent-receipt-template) covers monthly rent.
+
+
+===== FILE: pages/terms.md =====
+
+---
+{
+  "id": "p_5l033v6v2f2f18",
+  "site_id": "s_4z4u4i22375a5c",
+  "kind": "legal",
+  "path": "/terms",
+  "title": "Terms of Use – Real Rent Payments Only",
+  "description": "Terms of use for this site's rent receipt and rental paperwork tools: real transactions only, no legal advice, no warranty.",
+  "template": "page.html",
+  "content": {
+    "eyebrow": "Terms",
+    "h1": "Terms of Use",
+    "lede": "Free tools for real rental paperwork. What you may use them for, and what you may not.",
+    "updated": "December 14, 2026"
+  },
+  "game_id": "",
+  "status": "ready",
+  "published_at": 1797254964670,
+  "created_at": 1797253467854,
+  "updated_at": 1797262835136,
+  "noindex": false,
+  "tool": "",
+  "content_updated_at": 1797262835136
+}
+---
+These terms cover your use of this site and the documents it generates. By using the site you accept them.
+
+## What this site is
+
+A set of free browser-based tools for creating rental paperwork — rent receipts, general receipts, proof of rent payment and a printable rental application form. There is no account to create and no payment to make. Documents are printed with your browser's print dialog, where you can also choose to save them as PDF. The tools are provided as they are, without charge, for your own use.
+
+## Real transactions only
+
+Every document you generate must record a payment that actually happened or a form you are genuinely using in a real tenancy. You may not use these tools to:
+
+- create a record of a payment that was never made;
+- support a claim for reimbursement, insurance, benefits or tax relief that is not genuine;
+- impersonate any business, landlord, letting agent or other person;
+- create documents intended to deceive a court, a lender, an agency or an employer.
+
+A receipt is evidence. Producing a false one is a criminal matter in most jurisdictions, and the person who signed it is the person who carries that risk.
+
+## No legal or tax advice
+
+The content on this site explains common practice. It is not legal, tax or accounting advice, and it is no substitute for advice from a professional licensed where you live. Requirements for rent receipts, screening and tenancy records differ between countries, states and cities. Check what applies to you before relying on any document produced here.
+
+## No warranty
+
+We try to keep the tools working and the explanations accurate, but no warranty is given that the site will be uninterrupted, error-free, or that any generated document will satisfy a particular agency, lender or court. Use of the site is at your own risk.
+
+## Limitation of liability
+
+To the extent permitted by law, we are not liable for any loss arising from use of this site or from a document generated with it, including a document that is rejected by a third party.
+
+## Your content
+
+What you type belongs to you. It is processed in your browser and is not sent to us (see the [privacy policy](/privacy)). You are responsible for having the right to enter the information you enter, including any tenant or landlord details.
+
+## Changes
+
+These terms may be updated as the site changes. The version published here at the time you use the site is the one that applies.
+
+
+===== FILE: theme/layout.html =====
+
+<!DOCTYPE html>
+<html lang="{{ page.locale }}">
+<head>
+{{@head}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the generator</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">{{ site.name }}</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/receipt-generator">Receipt generator</a>
+      <a href="/rent-receipt-template">Templates</a>
+      <a href="/rental-application-form">Application form</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{@content}}
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col foot-about">
+      <p class="foot-brand">{{ site.name }}</p>
+      <p class="foot-note">Free rent receipt and rental paperwork tools. Nothing you type is uploaded — it stays in your own browser.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">Tools</p>
+      <a href="/">Rent receipt generator</a>
+      <a href="/receipt-generator">Receipt generator</a>
+      <a href="/proof-of-rent-payment">Proof of rent payment</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">Pages</p>
+      <a href="/rent-receipt-template">Rent receipt template</a>
+      <a href="/rental-application-form">Rental application form</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>&copy; {{ year }} {{ site.name }}. For records of real rent payments only. Not for reimbursement fraud, insurance claims or impersonating any business.</p>
+  </div>
+</footer>
+{{@body_end}}
+</body>
+</html>
+
+
+===== FILE: theme/page.html =====
+
+<article class="wrap article">
+  <p class="eyebrow">{{ content.eyebrow }}</p>
+  <h1 class="article-title">{{ content.h1 }}</h1>
+  <p class="article-lede">{{ content.lede }}</p>
+  {{#if content.updated}}<p class="article-meta">Last updated {{ content.updated }}</p>{{/if}}
+  <div class="prose">
+{{{ page.html }}}
+  </div>
+
+  {{#if content.faq}}
+  <section class="faq-section" aria-labelledby="faq-head">
+    <h2 id="faq-head">Questions people ask</h2>
+    {{#each content.faq as f}}
+    <details class="faq-item">
+      <summary>{{ f.q }}</summary>
+      <p>{{ f.a }}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <section class="related">
+    <h2>Keep going</h2>
+    <ul class="related-list">
+      <li><a href="/">Rent receipt generator &mdash; fill in and print</a></li>
+      <li><a href="/rent-receipt-template">Rent receipt template you can copy by hand</a></li>
+      <li><a href="/proof-of-rent-payment">Proof of rent payment</a></li>
+      <li><a href="/rental-application-form">Rental application form</a></li>
+    </ul>
+  </section>
+</article>
+
+
+
+===== FILE: theme/receipt-page.html =====
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-style-default="{{ content.style_default }}"
+         data-kicker="Rent Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real rent payment."
+         data-f-paid="{{ content.label_paid }}"
+         data-f-from="{{ content.label_from }}"
+         data-f-for="{{ content.label_for }}"
+         data-f-period="{{ content.label_period }}"
+         data-f-balance="{{ content.label_balance }}"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="Property"
+         data-p-period="Rent period"
+         data-p-balance="Remaining balance">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>More rent receipt tools</h2>
+  <ul class="related-list">
+    <li><a href="/">Rent receipt generator — all five styles</a></li>
+    {{#each content.related_links as r}}
+    <li><a href="{{ r.href }}">{{ r.label }}</a></li>
+    {{/each}}
+  </ul>
+</section>
+
+
+
+===== FILE: theme/rent-receipt-templates.html =====
+
+<article class="wrap article">
+  <p class="eyebrow">{{ content.eyebrow }}</p>
+  <h1 class="article-title">{{ content.h1 }}</h1>
+  <p class="article-lede">{{ content.lede }}</p>
+
+  <section class="style-overview" aria-labelledby="styles-head">
+    <h2 id="styles-head">Five rent receipt templates</h2>
+    <div class="style-grid">
+      {{#each content.style_cards as s}}
+      <div class="style-card" id="style-{{ s.key }}">
+        <a class="style-card-link" href="{{ s.href }}">
+          <span class="mini-receipt mini-{{ s.key }}" aria-hidden="true">
+            <span class="mini-title"></span>
+            <span class="mini-line"></span>
+            <span class="mini-line mini-short"></span>
+            <span class="mini-line"></span>
+            <span class="mini-amount"></span>
+            <span class="mini-sign"></span>
+            <span class="mini-extra"></span>
+          </span>
+          <span class="style-card-name">{{ s.name }}</span>
+          <span class="style-card-tag">{{ s.tag }}</span>
+        </a>
+        <p class="style-card-desc">{{ s.desc }}</p>
+        <p class="style-card-more"><a href="{{ s.href }}">{{ s.link_text }}</a></p>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+
+  <div class="prose">
+{{{ page.html }}}
+  </div>
+
+  {{#if content.faq}}
+  <section class="faq-section" aria-labelledby="faq-head">
+    <h2 id="faq-head">Questions people ask</h2>
+    {{#each content.faq as f}}
+    <details class="faq-item">
+      <summary>{{ f.q }}</summary>
+      <p>{{ f.a }}</p>
+    </details>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <section class="related">
+    <h2>More rent receipt pages</h2>
+    <ul class="related-list">
+      <li><a href="/">Rent receipt generator — fill in and print</a></li>
+      <li><a href="/printable-rent-receipt">Printable rent receipt — cut lines and page margins</a></li>
+      <li><a href="/landlord-rent-receipt">Landlord rent receipt — payment record for landlords</a></li>
+    </ul>
+  </section>
+</article>
+
+
+
+===== FILE: theme/script.js =====
+
+// print buttons on pages that have no generator (blank templates, forms)
+Array.prototype.forEach.call(document.querySelectorAll("[data-print]"), function (btn) {
+  btn.addEventListener("click", function () { window.print(); });
+});
+
+
+
+===== FILE: theme/style.css =====
+
+:root{
+  --bg:#D9D5CC;
+  --surface:#FFFEFA;
+  --text:#141414;
+  --muted:#5A564E;
+  --line:#B8B2A6;
+  --line-strong:#141414;
+  --accent:#A33A2B;
+  --placeholder:#8A857A;
+  --shadow:0 8px 18px -12px rgb(20 20 20 / .38);
+  --mono:"IBM Plex Mono",ui-monospace,"Courier New",monospace;
+  --serif:var(--mono);
+  --sans:var(--mono);
+  --radius:0px;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-5:20px; --space-6:26px; --space-7:34px; --space-8:44px; --space-9:64px;
+  --fs-2xs:11px; --fs-xs:11px; --fs-sm:12px; --fs-base:13px;
+  --fs-lg:15px; --fs-xl:16px; --fs-2xl:21px; --fs-3xl:21px; --fs-4xl:22px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--mono);font-size:var(--fs-base);line-height:1.65;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+h1,h2,h3{font-family:var(--mono);font-weight:600;line-height:1.3;margin:0}
+p{margin:0 0 var(--space-3)}
+a{color:var(--text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--muted)}
+img{max-width:100%;height:auto}
+ul,ol{margin:0 0 var(--space-3);padding-left:1.25em}
+li{margin-bottom:var(--space-1)}
+strong{font-weight:600}
+:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+::selection{background:var(--text);color:var(--surface)}
+
+.wrap{max-width:720px;margin-inline:auto;padding-inline:20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--text);color:var(--surface);padding:8px 12px;z-index:50;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.skip:focus{left:12px}
+
+/* header */
+.site-head{border-bottom:1px dashed var(--line)}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;min-height:50px;padding-block:11px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:8px;color:var(--text);text-decoration:none;flex:none}
+.brand-mark{display:none}
+.brand-name{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.nav a{color:var(--muted);text-decoration:none;white-space:nowrap}
+.nav a:hover{color:var(--text);text-decoration:underline}
+.nav a + a::before{content:"·";display:inline-block;margin:0 7px;color:var(--muted);text-decoration:none}
+
+/* main sections sit in a narrow receipt-like column */
+main{display:block}
+.hero{padding:24px 0 22px}
+.hero .wrap{padding-inline:20px}
+main > .wrap{padding-block:24px}
+main > .hero + .wrap,
+main > .wrap + .wrap{border-top:1px dashed var(--line)}
+
+.eyebrow{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-title{font-size:22px;font-weight:600;line-height:1.3;text-transform:uppercase;letter-spacing:.1em;margin:0 0 10px;max-width:36ch}
+.hero-lede{font-size:12.5px;color:var(--muted);max-width:62ch;margin:0 0 20px}
+
+/* forms in the theme */
+.field{margin:0 0 16px}
+.field label{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.hint-inline{font-weight:400;letter-spacing:0;text-transform:none;color:var(--placeholder)}
+.field input,.field select{
+  width:100%;font-family:var(--mono);font-size:13px;color:var(--text);
+  background:transparent;border:0;border-bottom:1px solid var(--text);border-radius:0;
+  padding:8px 0;min-height:38px;transition:border-color 140ms ease;
+}
+.field input::placeholder{color:var(--placeholder)}
+.field input:focus,.field select:focus{outline:none;border-bottom:2px solid var(--text);padding-bottom:7px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+/* buttons */
+.btn{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-radius:0;cursor:pointer;min-height:40px;padding:0 16px;transition:background 140ms ease,color 140ms ease,border-color 140ms ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--text);color:var(--surface);border:1px solid var(--text)}
+.btn-primary:hover{background:var(--muted);border-color:var(--muted)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--text)}
+.btn-ghost:hover{background:var(--text);color:var(--surface)}
+
+/* prose / article */
+.prose{max-width:68ch}
+.prose h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:26px 0 10px}
+.prose h3{font-size:13px;font-weight:600;margin:18px 0 8px}
+.prose p,.prose li{font-size:13px}
+.prose ul,.prose ol{padding-left:1.2em}
+.prose table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:12px}
+.prose th,.prose td{text-align:left;padding:8px 10px;border-bottom:1px dashed var(--line);vertical-align:top}
+.prose th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:1px solid var(--text)}
+.prose blockquote{margin:16px 0;padding:2px 0 2px 12px;border-left:2px dashed var(--line);color:var(--muted)}
+.prose hr{border:0;border-top:1px dashed var(--line);margin:24px 0}
+.prose code{font-family:var(--mono);font-size:12px;border-bottom:1px dotted var(--line)}
+.article{padding-top:24px}
+.article-title{font-size:22px;font-weight:600;line-height:1.3;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px;max-width:36ch}
+.article-lede{font-size:12.5px;color:var(--muted);max-width:62ch}
+.article-meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.article > .style-overview,
+.article > .prose,
+.article > .faq-section,
+.article > .related{border-top:1px dashed var(--line);margin-top:22px;padding-top:22px}
+
+/* faq */
+.faq-section{padding-top:24px;max-width:68ch}
+.faq-section h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.faq-item{border-bottom:1px dashed var(--line);padding:11px 0}
+.faq-item summary{cursor:pointer;font-weight:600;font-size:13px;line-height:1.4;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:var(--text);font-family:var(--mono);font-size:15px;line-height:1;flex:none}
+.faq-item[open] summary::after{content:"–"}
+.faq-item p{margin:8px 0 0;color:var(--muted);font-size:13px;max-width:64ch}
+
+/* related */
+.related{padding-top:24px}
+.related h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.related-list{list-style:none;padding:0;margin:0;display:grid;gap:0;max-width:68ch}
+.related-list li{margin:0;border-top:1px dashed var(--line)}
+.related-list li:last-child{border-bottom:1px dashed var(--line)}
+.related-list a{display:block;padding:10px 0;font-size:12px;text-decoration:none;color:var(--text)}
+.related-list a:hover{color:var(--muted);text-decoration:underline}
+
+/* fillable sheets and copy boxes */
+.form-sheet{border:1px dashed var(--line);border-radius:0;padding:18px 16px;background:transparent;margin:0 0 18px}
+.form-sheet table{width:100%;border-collapse:collapse;margin:0}
+.form-sheet th{width:34%;text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:10px 10px 10px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.form-sheet td{padding:10px 0;border-bottom:1px dashed var(--line);font-size:12px;color:var(--muted)}
+.form-sheet tr:last-child th,.form-sheet tr:last-child td{border-bottom:0}
+.form-note{font-size:12px;color:var(--muted);margin-top:10px}
+.copy-box{border:1px dashed var(--line);border-radius:0;background:transparent;padding:16px;margin:0 0 18px;font-size:12px}
+.copy-box p{margin:0 0 8px}
+.copy-box p:last-child{margin:0}
+.copy-box .line{border-bottom:1px solid var(--text);height:20px;display:block;margin:4px 0 10px}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+
+/* receipt style section (home) and template overview */
+.style-section{padding-top:24px}
+.style-section-head h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+.style-section-head p{margin:0 0 16px;color:var(--muted);font-size:12px;max-width:62ch}
+.style-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.style-card{display:flex;flex-direction:column;background:transparent;border:0;border-top:1px dashed var(--line);border-radius:0;padding:12px 0 0;text-align:left}
+a.style-card{text-decoration:none;color:var(--text)}
+a.style-card:hover .style-card-name{text-decoration:underline}
+.style-card-link{display:flex;flex-direction:column;gap:3px;color:var(--text);text-decoration:none}
+.style-card-link:hover .style-card-name{text-decoration:underline}
+.style-card-name{font-family:var(--mono);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.style-card-tag{font-size:12px;color:var(--muted);letter-spacing:.03em}
+.style-card-desc{margin:10px 0 8px;font-size:12px;color:var(--muted);line-height:1.55}
+.style-card-more{margin:auto 0 0;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.style-card-more a{text-decoration:none;font-weight:600}
+.style-card-more a:hover{text-decoration:underline}
+.style-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+
+.mini-receipt{display:flex;flex-direction:column;gap:7px;width:100%;max-width:220px;margin:0 auto 10px;height:126px;padding:12px 12px;border-radius:1px;background:var(--surface);box-sizing:border-box;overflow:hidden;position:relative}
+.mini-receipt span{display:block;flex:none}
+.mini-line{height:2px;width:100%;background:var(--line);border-radius:0}
+.mini-short{width:62%}
+.mini-amount{height:8px;width:46%;background:var(--text);border-radius:0;margin-top:2px}
+.mini-sign{height:1px;width:58%;background:var(--muted);margin-top:auto}
+.mini-receipt .mini-title{height:6px;width:42%;background:var(--text);border-radius:0;margin:0 auto 4px}
+.mini-receipt .mini-extra{display:none}
+
+.mini-classic{border:1px solid var(--line)}
+.mini-classic .mini-line,.mini-classic .mini-sign{background:var(--muted)}
+
+.mini-printable{border:1px dashed var(--muted);padding:15px 13px}
+.mini-printable::before{content:"";position:absolute;inset:5px;border:1px solid var(--line);pointer-events:none}
+
+.mini-landlord{border:1px solid var(--text);padding-top:17px}
+.mini-landlord::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--text)}
+.mini-landlord .mini-sign{margin-top:auto;border-bottom:1px solid var(--text);height:5px;background:transparent}
+
+.mini-thermal{max-width:150px;background:var(--surface);border-top:2px dashed var(--text);border-bottom:2px dashed var(--text);border-left:0;border-right:0;border-radius:0;padding:13px 12px}
+.mini-thermal .mini-line,.mini-thermal .mini-sign{background:repeating-linear-gradient(90deg,var(--text) 0 4px,transparent 4px 7px);height:1px}
+.mini-thermal .mini-title,.mini-thermal .mini-amount{margin-left:auto;margin-right:0;background:var(--text)}
+.mini-thermal .mini-sign{margin-top:auto;width:70%}
+.mini-thermal .mini-extra{display:block;height:12px;margin-top:3px;background:repeating-linear-gradient(90deg,var(--text) 0 2px,transparent 2px 4px,var(--text) 4px 5px,transparent 5px 8px)}
+
+.mini-ledger{background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 16px,var(--line) 16px,var(--line) 17px);border:1px solid var(--line);padding-right:38px}
+.mini-ledger .mini-extra{display:block;position:absolute;right:8px;top:26px;width:28px;height:20px;border:1.5px solid var(--accent);border-radius:0;transform:rotate(-6deg);opacity:.9}
+.mini-ledger .mini-extra::after{content:""}
+
+.style-overview{margin:22px 0 0}
+.style-overview h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 14px}
+
+/* footer */
+.site-foot{margin-top:0;border-top:1px dashed var(--line);padding:20px 0 28px;font-size:12px;color:var(--muted)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px}
+.foot-about{padding-right:10px}
+.foot-brand{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text);margin:0 0 6px}
+.foot-note{color:var(--muted);font-size:12px;max-width:40ch;margin:0;line-height:1.6}
+.foot-head{margin:0 0 5px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text);font-weight:600}
+.foot-col a{display:block;color:var(--muted);font-size:12px;text-decoration:none;padding:2px 0}
+.foot-col a:hover{color:var(--text);text-decoration:underline}
+.foot-legal{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line)}
+.foot-legal p{margin:0;font-size:12px;line-height:1.6;color:var(--muted);max-width:none}
+
+/* print: receipt and necessary content only */
+@media print{
+  @page{margin:14mm}
+  body{background:var(--surface);color:var(--text);font-size:12px}
+  .site-head,.site-foot,.skip,.gen-form,.gen-actions,.gen-hint,.related,.faq-section,.style-section,.style-overview,.style-picker,.currency-picker,.currency-menu,.date-toggle,.date-calendar{display:none !important}
+  .wrap{max-width:none;padding:0}
+  main > .wrap,main > .hero + .wrap,main > .wrap + .wrap{border-top:0;padding:0}
+  body:has(#receipt-paper) .hero-title,
+  body:has(#receipt-paper) .hero-lede,
+  body:has(#receipt-paper) .eyebrow,
+  body:has(#receipt-paper) .prose,
+  body:has(#receipt-paper) .article,
+  body:has(#receipt-paper) .article-title,
+  body:has(#receipt-paper) .article-lede{display:none !important}
+  body:has(#receipt-paper) .hero{padding:0}
+  body:has(#receipt-paper) .gen{display:block;border-top:0;padding:0}
+  body:has(#receipt-paper) .gen-side{position:static}
+  body:has(#receipt-paper) .paper-wrap{padding-top:0}
+  body:has(#receipt-paper) .paper-wrap::before{display:none}
+  .article,.prose{max-width:none}
+  .article-title,.article-lede{max-width:none}
+  .prose a{color:var(--text);text-decoration:none}
+  .prose table{page-break-inside:avoid}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
+
+@media (max-width:900px){
+  .foot-grid{grid-template-columns:1fr 1fr;gap:14px 18px}
+  .foot-about{grid-column:1 / -1;padding-right:0}
+}
+@media (max-width:860px){
+  .style-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  .head-inner{align-items:flex-start;flex-direction:column;gap:5px;padding-block:10px}
+  .nav{font-size:11px}
+  .nav a + a::before{margin:0 5px}
+}
+@media (max-width:600px){
+  .wrap{padding-inline:16px}
+  .hero{padding:20px 0 18px}
+  .hero .wrap{padding-inline:16px}
+  .hero-title,.article-title{font-size:21px;letter-spacing:.08em}
+  .field-row{grid-template-columns:1fr;gap:0}
+  .btn{flex:1 1 auto}
+  .prose h2{font-size:13px}
+  .prose table{display:block;overflow-x:auto}
+  .style-grid{grid-template-columns:1fr;gap:8px}
+  .style-card{max-width:360px;margin:0 auto;width:100%}
+  .foot-grid{grid-template-columns:1fr;gap:16px}
+  .style-links .btn{flex:1 1 100%}
+}
+
+
+
+===== FILE: theme/tool-generic.html =====
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-kicker="Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real payment for real work or goods."
+         data-f-paid="Paid to (business or person)"
+         data-f-from="Received from (client or buyer)"
+         data-f-for="What was paid for"
+         data-f-period="Work or service period"
+         data-f-balance="Amount still owed"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="For"
+         data-p-period="Period"
+         data-p-balance="Still owed">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>Other paperwork here</h2>
+  <ul class="related-list">
+    <li><a href="/">Rent receipt generator for landlords and tenants</a></li>
+    <li><a href="/proof-of-rent-payment">Proof of rent payment letter</a></li>
+    <li><a href="/rent-receipt-template">Rent receipt template to copy by hand</a></li>
+    <li><a href="/rental-application-form">Printable rental application form</a></li>
+  </ul>
+</section>
+
+
+
+===== FILE: theme/tool.html =====
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">{{ content.eyebrow }}</p>
+    <h1 class="hero-title">{{ content.h1 }}</h1>
+    <p class="hero-lede">{{ content.lede }}</p>
+
+    <div data-gf-tool="{{ tool.key }}"
+         data-kicker="Rent Receipt"
+         data-foot="Generated with {{ site.name }} &middot; This receipt records a real rent payment."
+         data-f-paid="Paid to (landlord / property manager)"
+         data-f-from="Received from (tenant)"
+         data-f-for="Rental property address"
+         data-f-period="Rent period covered"
+         data-f-balance="Remaining balance, if any"
+         data-p-paid="Paid to"
+         data-p-from="Received from"
+         data-p-for="Property"
+         data-p-period="Rent period"
+         data-p-balance="Remaining balance">{{{ tool.html }}}</div>
+  </div>
+</section>
+
+<article class="wrap prose">
+{{{ page.html }}}
+</article>
+
+{{#if content.faq}}
+<section class="wrap faq-section" aria-labelledby="faq-head">
+  <h2 id="faq-head">Questions people ask</h2>
+  {{#each content.faq as f}}
+  <details class="faq-item">
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {{/each}}
+</section>
+{{/if}}
+
+{{#if content.style_cards}}
+<section class="wrap style-section" aria-labelledby="style-pick-head">
+  <div class="style-section-head">
+    <h2 id="style-pick-head">Pick a receipt style</h2>
+    <p>Five free layouts for the same receipt. Switch styles in the generator above and the details you typed stay exactly as they are.</p>
+  </div>
+  <div class="style-grid">
+    {{#each content.style_cards as s}}
+    <a class="style-card" href="{{ s.href }}">
+      <span class="mini-receipt mini-{{ s.key }}" aria-hidden="true">
+        <span class="mini-title"></span>
+        <span class="mini-line"></span>
+        <span class="mini-line mini-short"></span>
+        <span class="mini-line"></span>
+        <span class="mini-amount"></span>
+        <span class="mini-sign"></span>
+        <span class="mini-extra"></span>
+      </span>
+      <span class="style-card-name">{{ s.name }}</span>
+      <span class="style-card-tag">{{ s.tag }}</span>
+    </a>
+    {{/each}}
+  </div>
+  <div class="style-links">
+    <a class="btn btn-ghost" href="/rent-receipt-template">Rent receipt template overview</a>
+    <a class="btn btn-ghost" href="/printable-rent-receipt">Printable rent receipt</a>
+    <a class="btn btn-ghost" href="/landlord-rent-receipt">Landlord rent receipt</a>
+  </div>
+</section>
+{{/if}}
+
+<section class="wrap related">
+  <h2>Other rental paperwork</h2>
+  <ul class="related-list">
+    <li><a href="/rent-receipt-template">Rent receipt template you can copy or print</a></li>
+    <li><a href="/receipt-generator">Receipt generator for services, goods and cash jobs</a></li>
+    <li><a href="/proof-of-rent-payment">Proof of rent payment for lenders and agencies</a></li>
+    <li><a href="/rental-application-form">Printable rental application form</a></li>
+  </ul>
+</section>
+
+
+
+===== FILE: tool/receipt.css =====
+
+/* generator layout */
+.gen{display:grid;grid-template-columns:1fr;gap:22px;border-top:1px dashed var(--line);padding-top:18px}
+.gen-form{margin:0}
+.gen-side{position:static}
+.gen-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.gen-hint{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);max-width:52ch}
+.gen-hint strong{color:var(--text)}
+.amount-input{display:flex;gap:8px;align-items:stretch}
+
+/* style picker: small monospace tabs */
+.style-picker{display:flex;align-items:center;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.style-picker-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.style-picker-btns{display:flex;flex-wrap:wrap;gap:5px}
+.style-btn{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:transparent;border:1px dashed var(--line);border-radius:0;min-height:30px;padding:0 9px;cursor:pointer}
+.style-btn:hover{border-color:var(--text)}
+.style-btn:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.style-btn[aria-pressed="true"]{background:var(--text);border:1px solid var(--text);color:var(--surface)}
+
+/* custom currency dropdown */
+.currency-picker{position:relative;flex:0 0 112px}
+.currency-toggle{width:100%;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:13px;color:var(--text);background:var(--surface);border:1px solid var(--text);border-radius:0;padding:8px 9px 8px 10px;cursor:pointer;text-align:left}
+.currency-toggle:hover{border-color:var(--text)}
+.currency-toggle:focus-visible{outline:none;border-color:var(--text);box-shadow:0 0 0 2px var(--text)}
+.currency-caret{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--text);flex:none;transition:transform 140ms ease}
+.currency-picker.is-open .currency-caret{transform:rotate(180deg)}
+.currency-menu{position:absolute;top:calc(100% + 4px);left:0;z-index:40;min-width:118px;margin:0;padding:0;list-style:none;background:var(--surface);border:1px solid var(--text);border-radius:0;box-shadow:none}
+.currency-menu[hidden]{display:none}
+.currency-option{padding:7px 10px;font-size:12px;color:var(--text);cursor:pointer;white-space:nowrap;border-bottom:1px dashed var(--line)}
+.currency-option:last-child{border-bottom:0}
+.currency-option:hover,.currency-option.is-active,.currency-option:focus{background:var(--bg);outline:none}
+.currency-option[aria-selected="true"]{font-weight:600}
+
+/* custom date input + English calendar */
+.field .date-field{position:relative;display:flex;align-items:stretch}
+.field .date-field input{flex:1 1 auto;min-width:0;width:auto;border-radius:0}
+.date-toggle{flex:none;width:40px;min-height:38px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);color:var(--text);background:var(--surface);border:1px solid var(--text);border-radius:0;cursor:pointer;padding:0}
+.date-toggle:hover{background:var(--bg)}
+.date-toggle:focus-visible{outline:none;border-color:var(--text);box-shadow:0 0 0 2px var(--text)}
+.date-icon{display:block}
+.date-calendar{position:absolute;top:calc(100% + 6px);right:0;z-index:45;width:282px;max-width:calc(100vw - 32px);padding:12px;background:var(--surface);border:1px solid var(--text);border-radius:0;box-shadow:none;box-sizing:border-box;color:var(--text);font-family:var(--mono)}
+.date-calendar[hidden]{display:none}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cal-month{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+.cal-nav{width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:17px;line-height:1;color:var(--text);background:transparent;border:1px solid var(--text);border-radius:0;cursor:pointer;padding:0}
+.cal-nav:hover{background:var(--text);color:var(--surface)}
+.cal-nav:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.cal-weekdays{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-bottom:4px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);text-align:center}
+.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-day,.cal-blank{height:32px}
+.cal-day{border:1px solid transparent;border-radius:0;background:transparent;color:var(--text);font-family:var(--mono);font-size:11.5px;cursor:pointer;padding:0}
+.cal-day:hover{border-color:var(--text)}
+.cal-day:focus-visible{outline:2px solid var(--text);outline-offset:1px}
+.cal-day.is-today{background:var(--text);border-color:var(--text);color:var(--surface);font-weight:700}
+.cal-day.is-selected{background:var(--text);border-color:var(--text);color:var(--surface);font-weight:600}
+.cal-foot{display:flex;justify-content:flex-end;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.cal-today{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text);background:transparent;border:1px solid var(--text);border-radius:0;padding:6px 10px;cursor:pointer}
+.cal-today:hover{background:var(--text);color:var(--surface)}
+.date-error{margin:5px 0 0;font-size:12px;color:var(--accent);font-weight:600}
+.date-error[hidden]{display:none}
+.field .date-field input.is-invalid{border-color:var(--accent)}
+
+/* receipt paper: one strip of thermal paper */
+.paper-wrap{position:relative;padding-top:0}
+.paper-wrap::before{display:none}
+.paper{
+  position:relative;background:var(--surface);color:var(--text);
+  border:1px solid var(--line);border-radius:1px;box-shadow:var(--shadow);
+  padding:18px 18px 16px;font-family:var(--mono);font-size:13px;
+  font-variant-numeric:tabular-nums;
+}
+.paper-banner,.paper-barcode{display:none}
+.paper-banner{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.paper-kicker{margin:0 0 4px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--text);text-align:center}
+.paper-no{margin:0 0 14px;text-align:center;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.paper-no-sep{margin:0 6px}
+.paper-list{margin:0 0 14px;border-top:1px dashed var(--line)}
+.paper-list > div{display:grid;grid-template-columns:40% 1fr;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.paper-list dt{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.paper-list dd{margin:0;font-size:12px;color:var(--text);word-break:break-word}
+.paper-amount-label{margin:0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.paper-amount{font-family:var(--mono);font-size:23px;font-weight:700;line-height:1.25;margin:0 0 12px;letter-spacing:-.01em;color:var(--text)}
+.paper-note{margin:0 0 14px;font-size:11.5px;color:var(--muted);min-height:1em}
+.paper-sign{margin-top:14px}
+.paper-sign-line{margin:0 0 5px;border-bottom:1px solid var(--text);height:24px;max-width:230px}
+.paper-sign-label{margin:0;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.paper-foot{margin:14px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.paper-stamp{display:flex;position:absolute;right:16px;top:14px;width:auto;height:auto;padding:3px 7px;border:2px solid var(--accent);border-radius:1px;align-items:center;justify-content:center;transform:rotate(-6deg);color:var(--accent);font-family:var(--mono);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px;opacity:.9;line-height:1}
+.paper-stamp span{display:block}
+
+/* 1. Classic — minimal black and white */
+.rc-style-classic .paper{background:var(--surface);border:1px solid var(--line);border-radius:0;box-shadow:var(--shadow);padding:20px 20px 18px}
+
+/* 2. Printable — cut lines and page margins */
+.rc-style-printable .paper{
+  padding:30px 32px 26px;max-width:none;border:1px dashed var(--muted);border-radius:0;
+  background-color:var(--surface);
+  background-image:
+    linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),
+    linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted));
+  background-size:16px 1px,1px 16px,16px 1px,1px 16px;
+  background-position:left 8px top 8px,left 8px top 8px,right 8px bottom 8px,right 8px bottom 8px;
+  background-repeat:no-repeat;
+}
+.rc-style-printable .paper-banner-printable{display:block;margin:0 0 12px;text-align:center}
+.rc-style-printable .paper-stamp{right:24px;top:24px}
+
+/* 3. Landlord — boxed copy for the landlord's records */
+.rc-style-landlord .paper{border:1px solid var(--text);border-radius:0;padding:18px 18px 16px}
+.rc-style-landlord .paper-banner-landlord{display:block;margin:0 0 12px;padding:5px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);text-align:center;color:var(--text)}
+.rc-style-landlord .paper-kicker{text-align:left;font-size:12px;letter-spacing:.1em;margin-bottom:2px}
+.rc-style-landlord .paper-no{text-align:left;margin-bottom:12px}
+.rc-style-landlord .paper-list{border-top:1px solid var(--text)}
+.rc-style-landlord .paper-list > div{grid-template-columns:44% 1fr;padding:7px 0}
+.rc-style-landlord .paper-list dd{font-weight:600}
+.rc-style-landlord .paper-list dt{text-transform:none;letter-spacing:0;font-size:11px}
+.rc-style-landlord .paper-amount-label{text-transform:none;letter-spacing:0;font-size:11px}
+.rc-style-landlord .paper-amount{border:1px solid var(--text);padding:6px 10px;display:inline-block;min-width:170px;font-size:22px;margin-bottom:14px}
+.rc-style-landlord .paper-sign{margin-top:12px;border:1px dashed var(--line);padding:10px}
+.rc-style-landlord .paper-sign-line{max-width:none;border-bottom:1px solid var(--text)}
+.rc-style-landlord .paper-sign-label{font-size:11px;letter-spacing:0;text-transform:none}
+.rc-style-landlord .paper-stamp{right:14px;top:48px}
+
+/* 4. Thermal — narrow till-receipt style */
+.rc-style-thermal .paper{max-width:330px;margin:0 auto;background:var(--surface);border:0;border-top:2px dashed var(--text);border-bottom:2px dashed var(--text);border-radius:0;box-shadow:var(--shadow);padding:20px 18px 16px}
+.rc-style-thermal .paper-kicker{font-size:12px;letter-spacing:.24em}
+.rc-style-thermal .paper-no{font-size:11px;margin-bottom:12px}
+.rc-style-thermal .paper-list > div{display:flex;justify-content:space-between;gap:10px;padding:5px 0}
+.rc-style-thermal .paper-list dt{white-space:nowrap;font-size:11px}
+.rc-style-thermal .paper-list dd{font-size:11.5px;text-align:right}
+.rc-style-thermal .paper-amount-label{text-align:center;margin-top:10px}
+.rc-style-thermal .paper-amount{font-size:24px;text-align:center;margin:2px 0 10px}
+.rc-style-thermal .paper-note{text-align:center;font-size:12px}
+.rc-style-thermal .paper-sign{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.rc-style-thermal .paper-sign-line{max-width:none;border-bottom:1px dashed var(--text);height:22px}
+.rc-style-thermal .paper-sign-label{letter-spacing:0;text-transform:none}
+.rc-style-thermal .paper-foot{text-align:center;border-top:1px dashed var(--line)}
+.rc-style-thermal .paper-barcode{display:block;height:24px;margin:10px auto 4px;max-width:200px;background:repeating-linear-gradient(90deg,var(--text) 0 2px,transparent 2px 4px,var(--text) 4px 5px,transparent 5px 8px,var(--text) 8px 11px,transparent 11px 13px)}
+.rc-style-thermal .paper-banner-thermal{display:block;text-align:center;font-size:11px;letter-spacing:.12em;margin-top:6px}
+.rc-style-thermal .paper-stamp{position:static;margin:10px auto 0;transform:rotate(-3deg);width:fit-content}
+
+/* 5. Ledger — ruled bookkeeping lines with a stamp slot */
+.rc-style-ledger .paper{background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,var(--line) 25px,var(--line) 26px);border:1px solid var(--line);border-radius:0;padding-right:100px}
+.rc-style-ledger .paper-banner-ledger{display:block;margin:0 0 8px;text-align:right;font-size:11px;letter-spacing:.12em;color:var(--muted)}
+.rc-style-ledger .paper-kicker{text-align:left}
+.rc-style-ledger .paper-no{text-align:left}
+.rc-style-ledger .paper-list{border-top:1px solid var(--text)}
+.rc-style-ledger .paper-list > div{border-bottom:1px dashed var(--line);padding:6px 0}
+.rc-style-ledger .paper-sign-line{max-width:200px;border-bottom:1px solid var(--text)}
+.rc-style-ledger .paper-stamp{right:18px;top:54px}
+
+/* print: receipt only */
+@media print{
+  .style-picker,.currency-picker,.currency-menu,.date-toggle,.date-calendar{display:none !important}
+  .paper{box-shadow:none;border-radius:0;background:var(--surface);color:var(--text);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .rc-style-classic .paper{border:0;padding:0;max-width:520px}
+  .rc-style-printable .paper{max-width:none;width:auto;border:1px dashed var(--muted);padding:14mm;margin:0;background-color:var(--surface);background-image:linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted)),linear-gradient(var(--muted),var(--muted));background-size:16px 1px,1px 16px,16px 1px,1px 16px;background-position:left 8px top 8px,left 8px top 8px,right 8px bottom 8px,right 8px bottom 8px;background-repeat:no-repeat}
+  .rc-style-landlord .paper{max-width:640px;border:1px solid var(--text);padding:10mm;page-break-inside:avoid}
+  .rc-style-thermal .paper{max-width:80mm;margin:0;border:0;border-top:2px dashed var(--text);border-bottom:2px dashed var(--text);padding:8mm 5mm;page-break-inside:avoid}
+  .rc-style-ledger .paper{max-width:640px;border:1px solid var(--line);padding:9mm;padding-right:30mm;background-color:var(--surface);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,var(--line) 25px,var(--line) 26px);page-break-inside:avoid}
+  .rc-style-ledger .paper-stamp{right:12mm;top:12mm}
+  .rc-style-thermal .paper-stamp{position:static;margin:10px auto 0}
+  .paper-list>div,.paper-sign{break-inside:avoid}
+}
+
+@media (max-width:600px){
+  .style-picker-label{width:100%}
+  .currency-picker{flex:0 0 106px}
+  .rc-style-printable .paper{padding:22px 16px 20px}
+  .rc-style-thermal .paper{max-width:100%}
+  .rc-style-landlord .paper-stamp{top:44px;right:10px}
+  .rc-style-ledger .paper{padding-right:20px}
+  .rc-style-ledger .paper-stamp{position:static;margin:10px 0 0 auto}
+}
+
+
+
+===== FILE: tool/receipt.html =====
+
+<div class="gen">
+  <form class="gen-form" id="receipt-form" autocomplete="off" novalidate>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-landlord" id="lb-paid">Paid to (landlord / business)</label>
+        <input id="f-landlord" name="landlord" type="text" placeholder="Dana Whitfield">
+      </div>
+      <div class="field">
+        <label for="f-tenant" id="lb-from">Received from (tenant / client)</label>
+        <input id="f-tenant" name="tenant" type="text" placeholder="Jordan Alvarez">
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-property" id="lb-for">Rental property address</label>
+      <input id="f-property" name="property" type="text" placeholder="1420 Maple Street, Apt 3B, Columbus, OH 43201">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-amount">Amount paid</label>
+        <div class="amount-input">
+          <select id="f-currency" name="currency" aria-label="Currency" tabindex="-1" hidden>
+            <option value="USD">$ USD</option>
+            <option value="GBP">&pound; GBP</option>
+            <option value="EUR">&euro; EUR</option>
+            <option value="CAD">$ CAD</option>
+            <option value="AUD">$ AUD</option>
+          </select>
+          <div class="currency-picker" id="currency-picker">
+            <button type="button" class="currency-toggle" id="currency-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="currency-menu" aria-label="Currency">
+              <span id="currency-toggle-text">$ USD</span>
+              <span class="currency-caret" aria-hidden="true"></span>
+            </button>
+            <ul class="currency-menu" id="currency-menu" role="listbox" aria-label="Currency" hidden>
+              <li class="currency-option" role="option" data-value="USD" aria-selected="true" tabindex="-1">$ USD</li>
+              <li class="currency-option" role="option" data-value="GBP" aria-selected="false" tabindex="-1">&pound; GBP</li>
+              <li class="currency-option" role="option" data-value="EUR" aria-selected="false" tabindex="-1">&euro; EUR</li>
+              <li class="currency-option" role="option" data-value="CAD" aria-selected="false" tabindex="-1">$ CAD</li>
+              <li class="currency-option" role="option" data-value="AUD" aria-selected="false" tabindex="-1">$ AUD</li>
+            </ul>
+          </div>
+          <input id="f-amount" name="amount" type="text" inputmode="decimal" placeholder="1850.00">
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-date-display">Date received</label>
+        <div class="date-field">
+          <input id="f-date-display" type="text" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY" aria-describedby="date-error">
+          <button type="button" class="date-toggle" id="date-calendar-toggle" aria-label="Open calendar" aria-haspopup="dialog" aria-expanded="false" aria-controls="receipt-calendar">
+            <svg class="date-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+          <div class="date-calendar" id="receipt-calendar" role="dialog" aria-label="Choose date" hidden>
+            <div class="cal-head">
+              <button type="button" class="cal-nav" data-cal-prev aria-label="Previous month">&lsaquo;</button>
+              <span class="cal-month" id="cal-month-label">December 2026</span>
+              <button type="button" class="cal-nav" data-cal-next aria-label="Next month">&rsaquo;</button>
+            </div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+            </div>
+            <div class="cal-days" id="cal-days" role="group" aria-labelledby="cal-month-label"></div>
+            <div class="cal-foot">
+              <button type="button" class="cal-today" id="cal-today-btn">Today</button>
+            </div>
+          </div>
+        </div>
+        <input id="f-date" name="date" type="hidden" value="">
+        <p class="date-error" id="date-error" role="alert" hidden>Enter a valid date as MM/DD/YYYY.</p>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-period" id="lb-period">Rent period covered</label>
+        <input id="f-period" name="period" type="text" placeholder="December 2026">
+      </div>
+      <div class="field">
+        <label for="f-method">Payment method</label>
+        <select id="f-method" name="method">
+          <option>Bank transfer</option>
+          <option>Cash</option>
+          <option>Check</option>
+          <option>Card payment</option>
+          <option>Money order</option>
+          <option>Zelle / Venmo / cash app</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-no">Receipt number <span class="hint-inline">(auto)</span></label>
+        <input id="f-no" name="receipt_no" type="text">
+      </div>
+      <div class="field">
+        <label for="f-balance" id="lb-balance">Remaining balance, if any</label>
+        <input id="f-balance" name="balance" type="text" inputmode="decimal" placeholder="Optional">
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-note">Note on this receipt <span class="hint-inline">(optional)</span></label>
+      <input id="f-note" name="note" type="text" placeholder="e.g. Paid in full, thank you">
+    </div>
+  </form>
+
+  <div class="gen-side">
+    <div class="style-picker" id="receipt-style-picker" role="group" aria-label="Receipt style">
+      <span class="style-picker-label">Style</span>
+      <div class="style-picker-btns">
+        <button type="button" class="style-btn" data-receipt-style="classic" aria-pressed="true">Classic</button>
+        <button type="button" class="style-btn" data-receipt-style="printable" aria-pressed="false">Printable</button>
+        <button type="button" class="style-btn" data-receipt-style="landlord" aria-pressed="false">Landlord</button>
+        <button type="button" class="style-btn" data-receipt-style="thermal" aria-pressed="false">Thermal</button>
+        <button type="button" class="style-btn" data-receipt-style="ledger" aria-pressed="false">Ledger</button>
+      </div>
+    </div>
+    <div class="paper-wrap">
+      <div class="paper" id="receipt-paper" aria-live="polite">
+        <div class="paper-banner paper-banner-printable">Cut along the dashed line &middot; Print at 100% on Letter or A4</div>
+        <div class="paper-banner paper-banner-landlord">Landlord copy &middot; Keep for your records</div>
+        <div class="paper-banner paper-banner-ledger">Ledger copy</div>
+        <p class="paper-kicker" id="p-kicker">Receipt</p>
+        <p class="paper-no"><span id="p-no">&nbsp;</span><span class="paper-no-sep">&middot;</span><span id="p-date">&nbsp;</span></p>
+        <dl class="paper-list">
+          <div><dt id="p-l-from">Received from</dt><dd id="p-tenant">&nbsp;</dd></div>
+          <div><dt id="p-l-paid">Paid to</dt><dd id="p-landlord">&nbsp;</dd></div>
+          <div><dt id="p-l-for">For</dt><dd id="p-property">&nbsp;</dd></div>
+          <div><dt id="p-l-period">Period</dt><dd id="p-period">&nbsp;</dd></div>
+          <div><dt>Payment method</dt><dd id="p-method">&nbsp;</dd></div>
+          <div id="row-balance"><dt id="p-l-balance">Remaining balance</dt><dd id="p-balance">&nbsp;</dd></div>
+        </dl>
+        <p class="paper-amount-label">Amount paid</p>
+        <p class="paper-amount" id="p-amount">$0.00</p>
+        <p class="paper-note" id="p-note"></p>
+        <div class="paper-sign">
+          <p class="paper-sign-line"></p>
+          <p class="paper-sign-label">Signature of the person receiving payment</p>
+        </div>
+        <p class="paper-foot" id="p-foot">This receipt records a real payment.</p>
+        <div class="paper-barcode" aria-hidden="true"></div>
+        <p class="paper-banner paper-banner-thermal">Thank you &middot; Please retain this receipt</p>
+        <div class="paper-stamp" aria-hidden="true"><span>PAID</span></div>
+      </div>
+    </div>
+    <div class="gen-actions">
+      <button class="btn btn-primary" type="button" id="print-receipt">Print / save as PDF</button>
+      <button class="btn btn-ghost" type="button" id="reset-receipt">Reset</button>
+      <button class="btn btn-ghost" type="button" id="copy-receipt">Copy as text</button>
+    </div>
+    <p class="gen-hint">Print / save as PDF opens your browser's print dialog &mdash; pick <strong>Save as PDF</strong>. What you type never leaves this browser.</p>
+  </div>
+</div>
+
+
+===== FILE: tool/receipt.js =====
+
+var $ = function (sel) { return root.querySelector(sel); };
+
+var STORE_KEY = "por-receipt-v1";
+var SYMBOL = { USD: "$", GBP: "\u00a3", EUR: "\u20ac", CAD: "CA$", AUD: "A$" };
+var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+var form = $("#receipt-form");
+if (!form) return;
+
+var el = {
+  landlord: $("#f-landlord"),
+  tenant: $("#f-tenant"),
+  property: $("#f-property"),
+  amount: $("#f-amount"),
+  currency: $("#f-currency"),
+  date: $("#f-date"),
+  period: $("#f-period"),
+  method: $("#f-method"),
+  no: $("#f-no"),
+  balance: $("#f-balance"),
+  note: $("#f-note")
+};
+
+var out = {
+  kicker: $("#p-kicker"),
+  no: $("#p-no"),
+  date: $("#p-date"),
+  tenant: $("#p-tenant"),
+  landlord: $("#p-landlord"),
+  property: $("#p-property"),
+  period: $("#p-period"),
+  method: $("#p-method"),
+  balance: $("#p-balance"),
+  amount: $("#p-amount"),
+  note: $("#p-note"),
+  foot: $("#p-foot")
+};
+var rowBalance = $("#row-balance");
+
+// per-page wording, handed in from the page template
+var d = root.dataset || {};
+function setLabel(id, text) {
+  var node = $("#" + id);
+  if (node && text) node.textContent = text;
+}
+if (d.kicker) { out.kicker.textContent = d.kicker; }
+if (d.foot) { out.foot.textContent = d.foot; }
+setLabel("lb-paid", d.fPaid);
+setLabel("lb-from", d.fFrom);
+setLabel("lb-for", d.fFor);
+setLabel("lb-period", d.fPeriod);
+setLabel("lb-balance", d.fBalance);
+setLabel("p-l-paid", d.pPaid);
+setLabel("p-l-from", d.pFrom);
+setLabel("p-l-for", d.pFor);
+setLabel("p-l-period", d.pPeriod);
+setLabel("p-l-balance", d.pBalance);
+
+var STYLE_CLASSES = { classic: "rc-style-classic", printable: "rc-style-printable", landlord: "rc-style-landlord", thermal: "rc-style-thermal", ledger: "rc-style-ledger" };
+var styleBtns = root.querySelectorAll("[data-receipt-style]");
+function applyStyle(name) {
+  if (!STYLE_CLASSES[name]) name = "classic";
+  Object.keys(STYLE_CLASSES).forEach(function (k) { root.classList.remove(STYLE_CLASSES[k]); });
+  root.classList.add(STYLE_CLASSES[name]);
+  Array.prototype.forEach.call(styleBtns, function (btn) {
+    btn.setAttribute("aria-pressed", btn.getAttribute("data-receipt-style") === name ? "true" : "false");
+  });
+}
+applyStyle(d.styleDefault || "classic");
+Array.prototype.forEach.call(styleBtns, function (btn) {
+  btn.addEventListener("click", function () { applyStyle(btn.getAttribute("data-receipt-style")); });
+});
+
+/* custom currency dropdown (the original select stays in the form as the value store) */
+var currencyPicker = $("#currency-picker");
+var currencyToggle = $("#currency-toggle");
+var currencyToggleText = $("#currency-toggle-text");
+var currencyMenu = $("#currency-menu");
+var currencyOptions = currencyMenu ? currencyMenu.querySelectorAll("[data-value]") : [];
+var currencyLabels = {};
+var activeCurrencyIndex = 0;
+if (el.currency) {
+  Array.prototype.forEach.call(el.currency.options, function (opt) {
+    currencyLabels[opt.value] = opt.textContent.trim();
+  });
+}
+function isCurrencyOpen() { return !!(currencyMenu && !currencyMenu.hasAttribute("hidden")); }
+function setActiveCurrencyIndex(idx, focus) {
+  if (!currencyOptions.length) return;
+  activeCurrencyIndex = (idx + currencyOptions.length) % currencyOptions.length;
+  Array.prototype.forEach.call(currencyOptions, function (opt, i) {
+    opt.classList.toggle("is-active", i === activeCurrencyIndex);
+  });
+  if (focus) currencyOptions[activeCurrencyIndex].focus();
+}
+function updateCurrencyUI(value) {
+  if (currencyToggleText) currencyToggleText.textContent = currencyLabels[value] || value;
+  Array.prototype.forEach.call(currencyOptions, function (opt) {
+    opt.setAttribute("aria-selected", opt.getAttribute("data-value") === value ? "true" : "false");
+  });
+}
+function closeCurrencyMenu(focusToggle) {
+  if (!currencyMenu) return;
+  currencyMenu.hidden = true;
+  if (currencyPicker) currencyPicker.classList.remove("is-open");
+  if (currencyToggle) currencyToggle.setAttribute("aria-expanded", "false");
+  if (focusToggle && currencyToggle) currencyToggle.focus();
+}
+function openCurrencyMenu() {
+  if (!currencyMenu) return;
+  currencyMenu.hidden = false;
+  if (currencyPicker) currencyPicker.classList.add("is-open");
+  if (currencyToggle) currencyToggle.setAttribute("aria-expanded", "true");
+  var current = el.currency ? el.currency.value : "USD";
+  var currentIndex = 0;
+  Array.prototype.forEach.call(currencyOptions, function (opt, i) {
+    if (opt.getAttribute("data-value") === current) currentIndex = i;
+  });
+  setActiveCurrencyIndex(currentIndex, true);
+}
+function chooseCurrency(opt) {
+  if (!opt) return;
+  var value = opt.getAttribute("data-value");
+  if (el.currency) el.currency.value = value;
+  updateCurrencyUI(value);
+  closeCurrencyMenu(true);
+  render();
+}
+if (currencyToggle && currencyMenu) {
+  currencyToggle.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (isCurrencyOpen()) closeCurrencyMenu(true); else openCurrencyMenu();
+  });
+  currencyToggle.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!isCurrencyOpen()) openCurrencyMenu();
+    }
+  });
+  Array.prototype.forEach.call(currencyOptions, function (opt, idx) {
+    opt.addEventListener("click", function (e) { e.stopPropagation(); chooseCurrency(opt); });
+    opt.addEventListener("mouseenter", function () { setActiveCurrencyIndex(idx, false); });
+  });
+  currencyMenu.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown") { e.preventDefault(); setActiveCurrencyIndex(activeCurrencyIndex + 1, true); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActiveCurrencyIndex(activeCurrencyIndex - 1, true); }
+    else if (e.key === "Home") { e.preventDefault(); setActiveCurrencyIndex(0, true); }
+    else if (e.key === "End") { e.preventDefault(); setActiveCurrencyIndex(currencyOptions.length - 1, true); }
+    else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); chooseCurrency(currencyOptions[activeCurrencyIndex]); }
+    else if (e.key === "Escape") { e.preventDefault(); closeCurrencyMenu(true); }
+    else if (e.key === "Tab") { closeCurrencyMenu(false); }
+  });
+  document.addEventListener("click", function (e) {
+    if (!isCurrencyOpen()) return;
+    if (currencyPicker && currencyPicker.contains(e.target)) return;
+    closeCurrencyMenu(false);
+  });
+}
+
+/* custom date input + English calendar (the hidden input keeps the ISO date value) */
+var dateText = $("#f-date-display");
+var dateToggle = $("#date-calendar-toggle");
+var datePop = $("#receipt-calendar");
+var dateMonthLabel = $("#cal-month-label");
+var calDays = $("#cal-days");
+var dateError = $("#date-error");
+var calTodayBtn = $("#cal-today-btn");
+var calPrevBtn = datePop ? datePop.querySelector("[data-cal-prev]") : null;
+var calNextBtn = datePop ? datePop.querySelector("[data-cal-next]") : null;
+var calFocusISO = "";
+var calViewYear = new Date().getFullYear();
+var calViewMonth = new Date().getMonth();
+
+function parseISODateValue(v) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(v || ""))) return null;
+  var p = String(v).split("-"), y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+  var dt = new Date(y, m - 1, d);
+  if (dt.getFullYear() !== y || dt.getMonth() !== m - 1 || dt.getDate() !== d) return null;
+  return dt;
+}
+function isoFromDateObj(dt) {
+  return dt.getFullYear() + "-" + pad(dt.getMonth() + 1) + "-" + pad(dt.getDate());
+}
+function displayFromISO(v) {
+  var dt = parseISODateValue(v);
+  if (!dt) return "";
+  return pad(dt.getMonth() + 1) + "/" + pad(dt.getDate()) + "/" + dt.getFullYear();
+}
+function isoFromTyped(v) {
+  var m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(String(v || "").trim());
+  if (!m) return null;
+  var mo = Number(m[1]), da = Number(m[2]), yr = Number(m[3]);
+  if (mo < 1 || mo > 12 || da < 1 || da > 31 || String(yr).length !== 4) return null;
+  var dt = new Date(yr, mo - 1, da);
+  if (dt.getFullYear() !== yr || dt.getMonth() !== mo - 1 || dt.getDate() !== da) return null;
+  return isoFromDateObj(dt);
+}
+function formatDateDigits(raw) {
+  var digits = String(raw || "").replace(/\D/g, "").slice(0, 8);
+  var out = digits.slice(0, 2);
+  if (digits.length > 2) out += "/" + digits.slice(2, 4);
+  if (digits.length > 4) out += "/" + digits.slice(4, 8);
+  return out;
+}
+function showDateError(show) {
+  if (dateError) dateError.hidden = !show;
+  if (!dateText) return;
+  if (show) {
+    dateText.classList.add("is-invalid");
+    dateText.setAttribute("aria-invalid", "true");
+  } else {
+    dateText.classList.remove("is-invalid");
+    dateText.removeAttribute("aria-invalid");
+  }
+}
+function syncDateDisplay(iso) {
+  if (dateText) dateText.value = displayFromISO(iso);
+  showDateError(false);
+  var dt = parseISODateValue(iso);
+  if (dt) {
+    calViewYear = dt.getFullYear();
+    calViewMonth = dt.getMonth();
+    calFocusISO = iso;
+  }
+}
+function syncCalendarFromHidden() {
+  var iso = el.date ? el.date.value : todayISO();
+  var dt = parseISODateValue(iso);
+  if (!dt) dt = parseISODateValue(todayISO());
+  if (dt) {
+    calViewYear = dt.getFullYear();
+    calViewMonth = dt.getMonth();
+    calFocusISO = isoFromDateObj(dt);
+  }
+}
+function renderCalendar() {
+  if (!calDays || !dateMonthLabel) return;
+  dateMonthLabel.textContent = MONTHS[calViewMonth] + " " + calViewYear;
+  while (calDays.firstChild) calDays.removeChild(calDays.firstChild);
+  var firstDay = new Date(calViewYear, calViewMonth, 1).getDay();
+  var daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+  var selectedISO = el.date ? el.date.value : "";
+  var today = todayISO();
+  var i;
+  for (i = 0; i < firstDay; i++) {
+    var blank = document.createElement("span");
+    blank.className = "cal-blank";
+    blank.setAttribute("aria-hidden", "true");
+    calDays.appendChild(blank);
+  }
+  for (i = 1; i <= daysInMonth; i++) {
+    var iso = isoFromDateObj(new Date(calViewYear, calViewMonth, i));
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cal-day";
+    btn.textContent = String(i);
+    btn.setAttribute("data-iso", iso);
+    btn.setAttribute("aria-label", MONTHS[calViewMonth] + " " + i + ", " + calViewYear);
+    if (iso === today) btn.classList.add("is-today");
+    if (iso === selectedISO) {
+      btn.classList.add("is-selected");
+      btn.setAttribute("aria-pressed", "true");
+    }
+    btn.addEventListener("click", function () { selectCalendarDate(this.getAttribute("data-iso")); });
+    calDays.appendChild(btn);
+  }
+}
+function focusCalendarDay(iso) {
+  if (!calDays) return;
+  var target = calDays.querySelector('[data-iso="' + iso + '"]');
+  if (target) target.focus();
+}
+function shiftCalendarMonth(delta) {
+  var d = new Date(calViewYear, calViewMonth + delta, 1);
+  calViewYear = d.getFullYear();
+  calViewMonth = d.getMonth();
+  renderCalendar();
+}
+function moveCalendarFocus(daysDelta) {
+  var base = parseISODateValue(calFocusISO) || parseISODateValue(el.date ? el.date.value : "") || new Date();
+  var next = new Date(base.getFullYear(), base.getMonth(), base.getDate() + daysDelta);
+  calFocusISO = isoFromDateObj(next);
+  calViewYear = next.getFullYear();
+  calViewMonth = next.getMonth();
+  renderCalendar();
+  focusCalendarDay(calFocusISO);
+}
+function isDatePopOpen() { return !!(datePop && !datePop.hasAttribute("hidden")); }
+function openDatePop() {
+  if (!datePop) return;
+  syncCalendarFromHidden();
+  datePop.hidden = false;
+  if (dateToggle) dateToggle.setAttribute("aria-expanded", "true");
+  renderCalendar();
+  focusCalendarDay(calFocusISO);
+}
+function closeDatePop(focusToggle) {
+  if (!datePop) return;
+  datePop.hidden = true;
+  if (dateToggle) dateToggle.setAttribute("aria-expanded", "false");
+  if (focusToggle && dateToggle) dateToggle.focus();
+}
+function selectCalendarDate(iso) {
+  if (!iso) return;
+  if (el.date) el.date.value = iso;
+  syncDateDisplay(iso);
+  render();
+  closeDatePop(true);
+}
+function commitDateText() {
+  if (!dateText) return;
+  var raw = dateText.value.trim();
+  if (!raw) {
+    var fallback = (el.date && parseISODateValue(el.date.value)) ? el.date.value : todayISO();
+    if (el.date) el.date.value = fallback;
+    syncDateDisplay(fallback);
+    render();
+    return;
+  }
+  var iso = isoFromTyped(raw);
+  if (iso) {
+    if (el.date) el.date.value = iso;
+    syncDateDisplay(iso);
+    render();
+  } else {
+    showDateError(true);
+  }
+}
+if (dateToggle && datePop) {
+  dateToggle.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (isDatePopOpen()) closeDatePop(true); else openDatePop();
+  });
+  datePop.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { e.preventDefault(); closeDatePop(true); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); moveCalendarFocus(-1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); moveCalendarFocus(1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); moveCalendarFocus(-7); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); moveCalendarFocus(7); }
+    else if (e.key === "PageUp") { e.preventDefault(); shiftCalendarMonth(-1); }
+    else if (e.key === "PageDown") { e.preventDefault(); shiftCalendarMonth(1); }
+    else if (e.key === "Home") {
+      e.preventDefault();
+      var hb = parseISODateValue(calFocusISO) || new Date();
+      var hd = new Date(hb.getFullYear(), hb.getMonth(), 1);
+      calFocusISO = isoFromDateObj(hd); calViewYear = hd.getFullYear(); calViewMonth = hd.getMonth();
+      renderCalendar(); focusCalendarDay(calFocusISO);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      var eb = parseISODateValue(calFocusISO) || new Date();
+      var ed = new Date(eb.getFullYear(), eb.getMonth() + 1, 0);
+      calFocusISO = isoFromDateObj(ed); calViewYear = ed.getFullYear(); calViewMonth = ed.getMonth();
+      renderCalendar(); focusCalendarDay(calFocusISO);
+    }
+  });
+  if (calPrevBtn) calPrevBtn.addEventListener("click", function () { shiftCalendarMonth(-1); });
+  if (calNextBtn) calNextBtn.addEventListener("click", function () { shiftCalendarMonth(1); });
+  if (calTodayBtn) calTodayBtn.addEventListener("click", function () { selectCalendarDate(todayISO()); });
+  document.addEventListener("click", function (e) {
+    if (!isDatePopOpen()) return;
+    if (datePop.contains(e.target) || (dateToggle && dateToggle.contains(e.target))) return;
+    closeDatePop(false);
+  });
+}
+if (dateText) {
+  dateText.addEventListener("input", function () {
+    var formatted = formatDateDigits(dateText.value);
+    if (dateText.value !== formatted) dateText.value = formatted;
+    showDateError(false);
+    var iso = isoFromTyped(formatted);
+    if (iso) {
+      if (el.date) el.date.value = iso;
+      syncDateDisplay(iso);
+      render();
+    } else if (formatted.length === 10) {
+      showDateError(true);
+    }
+  });
+  dateText.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); commitDateText(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); openDatePop(); }
+    else if (e.key === "Escape" && isDatePopOpen()) { closeDatePop(true); }
+  });
+  dateText.addEventListener("blur", function () { commitDateText(); });
+}
+
+function pad(n) { return String(n).padStart(2, "0"); }
+
+function todayISO() {
+  var dt = new Date();
+  return dt.getFullYear() + "-" + pad(dt.getMonth() + 1) + "-" + pad(dt.getDate());
+}
+
+function currentPeriod() {
+  var dt = new Date();
+  return MONTHS[dt.getMonth()] + " " + dt.getFullYear();
+}
+
+function makeReceiptNo() {
+  var dt = new Date();
+  var ym = String(dt.getFullYear()) + pad(dt.getMonth() + 1);
+  return "RR-" + ym + "-" + (Math.floor(Math.random() * 9000) + 1000);
+}
+
+function longDate(value) {
+  if (!value) return "";
+  var parts = String(value).split("-");
+  if (parts.length !== 3) return value;
+  var y = Number(parts[0]), m = Number(parts[1]), day = Number(parts[2]);
+  if (!y || !m || !day || m < 1 || m > 12) return value;
+  return MONTHS[m - 1] + " " + day + ", " + y;
+}
+
+function money(value, currency) {
+  var sym = SYMBOL[currency] || "$";
+  var cleaned = String(value || "").replace(/[^0-9.\-]/g, "");
+  var n = cleaned ? Number(cleaned) : 0;
+  if (!isFinite(n)) n = 0;
+  return sym + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function setText(node, value) {
+  if (!node) return;
+  node.textContent = value || "\u2014";
+}
+
+function save() {
+  try {
+    var data = {};
+    Object.keys(el).forEach(function (k) {
+      if (el[k] && el[k].value !== undefined && el[k].value !== "") data[k] = el[k].value;
+    });
+    localStorage.setItem(STORE_KEY, JSON.stringify(data));
+  } catch (e) {}
+}
+
+function restore() {
+  var raw = null;
+  try { raw = localStorage.getItem(STORE_KEY); } catch (e) { return; }
+  if (!raw) return;
+  var data;
+  try { data = JSON.parse(raw); } catch (e) { return; }
+  if (!data || typeof data !== "object") return;
+  Object.keys(el).forEach(function (k) {
+    if (el[k] && typeof data[k] === "string" && data[k] !== "") el[k].value = data[k];
+  });
+}
+
+function render() {
+  var currency = el.currency ? el.currency.value : "USD";
+  setText(out.no, el.no ? el.no.value : "");
+  setText(out.date, longDate(el.date ? el.date.value : ""));
+  setText(out.tenant, el.tenant.value);
+  setText(out.landlord, el.landlord.value);
+  setText(out.property, el.property.value);
+  setText(out.period, el.period.value);
+  setText(out.method, el.method.value);
+  if (out.amount) out.amount.textContent = money(el.amount.value, currency);
+  var bal = el.balance && el.balance.value.trim();
+  if (rowBalance) rowBalance.style.display = bal ? "" : "none";
+  if (bal) setText(out.balance, money(bal, currency));
+  if (out.note) out.note.textContent = el.note && el.note.value.trim() ? el.note.value.trim() : "";
+  save();
+}
+
+if (el.date && !el.date.value) el.date.value = todayISO();
+if (el.period && !el.period.value) el.period.value = currentPeriod();
+if (el.no && !el.no.value) el.no.value = makeReceiptNo();
+restore();
+updateCurrencyUI(el.currency ? el.currency.value : "USD");
+syncDateDisplay(el.date ? el.date.value : todayISO());
+
+form.addEventListener("input", render);
+form.addEventListener("change", render);
+form.addEventListener("submit", function (e) { e.preventDefault(); });
+
+var reset = $("#reset-receipt");
+if (reset) reset.addEventListener("click", function () {
+  Object.keys(el).forEach(function (k) {
+    if (el[k] && el[k].tagName === "INPUT" && el[k].type === "text") el[k].value = "";
+  });
+  if (el.date) el.date.value = todayISO();
+  if (el.period) el.period.value = currentPeriod();
+  if (el.no) el.no.value = makeReceiptNo();
+  syncDateDisplay(el.date ? el.date.value : todayISO());
+  if (datePop) closeDatePop(false);
+  render();
+});
+
+var printBtn = $("#print-receipt");
+if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+
+var copyBtn = $("#copy-receipt");
+if (copyBtn) copyBtn.addEventListener("click", function () {
+  var lines = [
+    (out.kicker ? out.kicker.textContent : "RECEIPT").toUpperCase(),
+    "Receipt no: " + (el.no.value || "-") + "   Date: " + (longDate(el.date.value) || "-"),
+    ($("#p-l-from") ? $("#p-l-from").textContent : "Received from") + ": " + (el.tenant.value || "-"),
+    ($("#p-l-paid") ? $("#p-l-paid").textContent : "Paid to") + ": " + (el.landlord.value || "-"),
+    ($("#p-l-for") ? $("#p-l-for").textContent : "For") + ": " + (el.property.value || "-"),
+    ($("#p-l-period") ? $("#p-l-period").textContent : "Period") + ": " + (el.period.value || "-"),
+    "Payment method: " + (el.method.value || "-"),
+    "Amount paid: " + money(el.amount.value, el.currency.value),
+    el.balance && el.balance.value.trim() ? "Remaining balance: " + money(el.balance.value, el.currency.value) : "",
+    el.note && el.note.value.trim() ? "Note: " + el.note.value.trim() : ""
+  ].filter(Boolean).join("\n");
+  var done = function () {
+    var old = copyBtn.textContent;
+    copyBtn.textContent = "Copied";
+    setTimeout(function () { copyBtn.textContent = old; }, 1600);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(lines).then(done, function () { window.prompt("Copy this receipt", lines); });
+  } else {
+    window.prompt("Copy this receipt", lines);
+  }
+});
+
+render();
