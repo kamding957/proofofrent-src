@@ -39,6 +39,22 @@
       {
         "a": "The generator writes USD, GBP, EUR, CAD and AUD. For other currencies, generate the receipt and write the currency code next to the amount by hand before signing.",
         "q": "Does it work outside the United States?"
+      },
+      {
+        "q": "Do I need to sign up or download an app?",
+        "a": "No. Open this page in your browser and start typing — there is no account, no sign-up and no app to install. The receipt preview updates as you fill in the form, so you can print or save it straight away."
+      },
+      {
+        "q": "Does it work on my phone?",
+        "a": "Yes. Open the page in Safari or Chrome on your phone, fill in the fields and print or save the receipt as a PDF. On a small screen the form and receipt switch to a single column, so nothing is squeezed or cut off."
+      },
+      {
+        "q": "Is there a watermark or a login?",
+        "a": "There is no watermark, no login and no email address required. Every style is free to print as many times as you need, and the details you type are kept only in this browser on your device."
+      },
+      {
+        "q": "Is a handwritten rent receipt valid?",
+        "a": "Usually yes as proof of payment, as long as the receipt clearly identifies the payer, the person who received the money, the property, the rent period, the amount and the date, and is signed by the person who received the money. A typed receipt with a receipt number, payment method and signature line is easier to read and file if a dispute arises. This is general information, not legal advice; rules differ by state and country, so check local requirements."
       }
     ],
     "h1": "Free Rent Receipt Generator",
@@ -80,10 +96,10 @@
   "status": "ready",
   "published_at": 1797254964670,
   "created_at": 1797253388428,
-  "updated_at": 1797265386961,
+  "updated_at": 1797331322947,
   "noindex": false,
   "tool": "receipt",
-  "content_updated_at": 1797265386961
+  "content_updated_at": 1797331322947
 }
 ---
 A rent receipt is the proof that money changed hands for a place to live. Landlords use it to close the loop on a month's rent; tenants use it to prove they paid. Without one, both sides are left with a bank statement that shows a transfer but not what it was for — and that gap causes real problems at tax time, at the end of a lease, and when a tenant needs to show a lender or a caseworker that rent has been paid on time.
