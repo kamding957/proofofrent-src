@@ -446,6 +446,7 @@ main > .wrap + .wrap {
 }
 
 /* related */
+.related { max-width: 68ch; }
 .related h2 {
   font-family: var(--serif);
   font-size: 22px;
@@ -458,7 +459,7 @@ main > .wrap + .wrap {
   margin: 0;
   display: grid;
   gap: 0;
-  max-width: 68ch;
+  max-width: none;
   border-top: 1.5px solid var(--line-strong);
 }
 .related-list li { margin: 0; border-bottom: 1px solid var(--line); }
