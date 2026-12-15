@@ -1,108 +1,31 @@
 /* ==========================================================================
-   Proof of Rent — Brand-Forward Stationery & Editorial Systems
-   1. notary (default) — Warm linen paper + charcoal desk blotter + seal red
-   2. ledgerbook       — Banker's green bookcloth masthead & folio + cream ledger
-   3. swiss            — Crisp paper white + architectural grid + vermilion
+   Proof of Rent — Notary Desk Brand System
+   Warm archival linen paper + Source Serif 4 + Seal Crimson (#9B2C20)
    ========================================================================== */
 
-:root,
-html[data-site-theme="notary"] {
+:root {
   --bg: #F3EFE6;
   --surface: #FCFBF8;
   --surface-paper: #FFFFFF;
-  --tray: #242320;
-  --tray-rule: #3F3D38;
+  --surface-band: #ECE7DC;
+  --tray: #23221F;
+  --tray-rule: #3D3A34;
   --text: #181A18;
   --muted: #56544D;
   --line: #D4CEC0;
+  --line-inner: #E6E1D6;
   --line-strong: #181A18;
-  --head-bg: #F3EFE6;
-  --head-text: #181A18;
-  --head-muted: #56544D;
-  --head-top: 4px solid #9B2C20;
-  --head-border: 3px double #181A18;
-  --seal-fill: #9B2C20;
   --accent: #9B2C20;
   --accent-hover: #7D2117;
   --accent-ink: #FFFFFF;
   --danger: #9B2C20;
   --stamp: #9B2C20;
   --placeholder: #858076;
-  --input-bg: #F6F3EC;
+  --input-bg: #F4F1EA;
   --input-focus-bg: #FFFFFF;
-  --input-border: 0;
-  --input-border-bottom: 1.5px solid #181A18;
-  --rule-top: 2px solid #181A18;
-  --serif: "Source Serif 4", Georgia, serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, monospace;
-}
-
-html[data-site-theme="ledgerbook"] {
-  --bg: #F6F2E7;
-  --surface: #FFFFFF;
-  --surface-paper: #FFFFFF;
-  --tray: #15372B;
-  --tray-rule: #2A5747;
-  --text: #151C19;
-  --muted: #4C5650;
-  --line: #CDC6B4;
-  --line-strong: #15372B;
-  --head-bg: #15372B;
-  --head-text: #F7F3E8;
-  --head-muted: #C6D4CE;
-  --head-top: 0;
-  --head-border: 3px solid #0E261D;
-  --seal-fill: #D8C38E;
-  --accent: #15372B;
-  --accent-hover: #0E261D;
-  --accent-ink: #F7F3E8;
-  --danger: #991B1B;
-  --stamp: #9E3426;
-  --placeholder: #7D847E;
-  --input-bg: #FCFBF7;
-  --input-focus-bg: #FFFFFF;
-  --input-border: 1px solid #C8C1AE;
-  --input-border-bottom: 1px solid #8A826F;
-  --rule-top: 3px solid #15372B;
-  --serif: "Libre Baskerville", Georgia, serif;
-  --sans: "Public Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, monospace;
-}
-
-html[data-site-theme="swiss"] {
-  --bg: #FFFFFF;
-  --surface: #FAFAFA;
-  --surface-paper: #FFFFFF;
-  --tray: #ECECE7;
-  --tray-rule: #111111;
-  --text: #111111;
-  --muted: #50504C;
-  --line: #D4D4CE;
-  --line-strong: #111111;
-  --head-bg: #FFFFFF;
-  --head-text: #111111;
-  --head-muted: #50504C;
-  --head-top: 4px solid #111111;
-  --head-border: 1px solid #111111;
-  --seal-fill: #C23414;
-  --accent: #C23414;
-  --accent-hover: #9C260C;
-  --accent-ink: #FFFFFF;
-  --danger: #C23414;
-  --stamp: #C23414;
-  --placeholder: #7D7D76;
-  --input-bg: #FFFFFF;
-  --input-focus-bg: #FFFFFF;
-  --input-border: 1px solid #111111;
-  --input-border-bottom: 1px solid #111111;
-  --rule-top: 2px solid #111111;
-  --serif: "Playfair Display", Georgia, serif;
-  --sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, monospace;
-}
-
-:root {
+  --mono: "IBM Plex Mono", ui-monospace, "Courier New", monospace;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -178,120 +101,59 @@ strong { font-weight: 600; }
 }
 .skip:focus { left: 16px; top: 12px; }
 
-/* preview bar (print-hidden) */
-.theme-bar {
-  background: #ECEAE4;
-  border-bottom: 1px solid #D0CCC2;
-  font-family: var(--sans);
-  font-size: 12px;
-  color: #181A18;
-}
-.theme-bar[hidden] { display: none; }
-.theme-bar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-block: 8px;
-  flex-wrap: wrap;
-}
-.theme-bar-label {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #56544D;
-  white-space: nowrap;
-}
-.theme-bar-btns { display: flex; flex-wrap: wrap; gap: 6px; }
-.theme-bar-btn {
-  font-family: var(--sans);
-  font-size: 12px;
-  font-weight: 500;
-  color: #181A18;
-  background: #FFFFFF;
-  border: 1px solid #C8C4BA;
-  border-radius: 0;
-  padding: 5px 12px;
-  min-height: 30px;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
-}
-.theme-bar-btn:hover { border-color: #181A18; }
-.theme-bar-btn[aria-pressed="true"] {
-  background: #181A18;
-  border-color: #181A18;
-  color: #FFFFFF;
-  font-weight: 600;
-}
-.theme-bar-hide {
-  font-family: var(--sans);
-  font-size: 12px;
-  color: #56544D;
-  background: transparent;
-  border: 0;
-  padding: 4px 6px;
-  cursor: pointer;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-  white-space: nowrap;
-}
-.theme-bar-hide:hover { color: #181A18; }
-
 /* header & bespoke receipt-house SVG emblem */
 .site-head {
-  background: var(--head-bg);
-  color: var(--head-text);
-  border-top: var(--head-top);
-  border-bottom: var(--head-border);
+  background: var(--bg);
+  color: var(--text);
+  border-top: 4px solid var(--accent);
+  border-bottom: 3px double var(--line-strong);
 }
 .head-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px 32px;
-  min-height: 68px;
+  min-height: 70px;
   padding-block: 12px;
 }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  color: var(--head-text);
+  gap: 12px;
+  color: var(--text);
   text-decoration: none;
   flex: none;
   white-space: nowrap;
 }
-.brand:hover { color: var(--head-text); }
+.brand:hover { color: var(--text); }
 .brand-mark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
+  width: 28px;
+  height: 28px;
   flex: none;
-  color: var(--head-text);
+  color: var(--text);
 }
 .brand-mark svg { display: block; }
-.brand-mark .brand-seal { fill: var(--seal-fill); }
+.brand-mark .brand-seal { fill: var(--accent); }
 
 .brand-name {
   font-family: var(--serif);
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 .nav {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 26px;
+  gap: 28px;
   font-size: 13.5px;
   font-weight: 500;
 }
 .nav a {
-  color: var(--head-muted);
+  color: var(--muted);
   text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
@@ -300,19 +162,15 @@ strong { font-weight: 600; }
   transition: color 140ms ease, border-color 140ms ease;
 }
 .nav a:hover {
-  color: var(--head-text);
-  border-bottom-color: var(--head-text);
-  text-decoration: none;
-}
-html[data-site-theme="notary"] .nav a:hover,
-html[data-site-theme="swiss"] .nav a:hover {
+  color: var(--text);
   border-bottom-color: var(--accent);
+  text-decoration: none;
 }
 
 /* main sections */
 main { display: block; }
-.hero { padding: 40px 0 44px; }
-main > .wrap { padding-block: 40px; }
+.hero { padding: 44px 0 48px; }
+main > .wrap { padding-block: 42px; }
 main > .hero + .wrap,
 main > .wrap + .wrap {
   border-top: 1px solid var(--line);
@@ -323,12 +181,12 @@ main > .wrap + .wrap {
   font-family: var(--mono);
   font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
 }
 .hero-title {
-  font-size: clamp(2.25rem, 3.8vw, 3.1rem);
+  font-size: clamp(2.35rem, 3.8vw, 3.15rem);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.07;
@@ -337,14 +195,14 @@ main > .wrap + .wrap {
 }
 .hero-lede {
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.62;
   color: var(--muted);
   max-width: 64ch;
-  margin: 0 0 30px;
+  margin: 0 0 32px;
 }
 
-/* forms in the theme */
-.field { margin: 0 0 18px; }
+/* forms in the theme (legal stationery ruled fields) */
+.field { margin: 0 0 20px; }
 .field label {
   display: block;
   font-family: var(--mono);
@@ -370,32 +228,27 @@ main > .wrap + .wrap {
   font-size: 14.5px;
   color: var(--text);
   background: var(--input-bg);
-  border: var(--input-border);
-  border-bottom: var(--input-border-bottom);
+  border: 0;
+  border-bottom: 1.5px solid var(--line-strong);
   border-radius: 0;
-  padding: 9px 12px;
+  padding: 9px 11px;
   min-height: 42px;
-  transition: border-color 140ms ease, background 140ms ease;
-}
-html[data-site-theme="notary"] .field input,
-html[data-site-theme="notary"] .field select {
-  padding-inline: 10px;
+  transition: border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
 }
 .field input::placeholder { color: var(--placeholder); }
 .field input:hover,
-.field select:hover { border-color: var(--text); }
+.field select:hover { background: #EFEBE1; }
 .field input:focus,
 .field select:focus {
   outline: none;
   background: var(--input-focus-bg);
-  border-color: var(--accent);
   border-bottom-color: var(--accent);
   box-shadow: inset 0 -1px 0 var(--accent);
 }
 .field-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 18px;
 }
 
 /* buttons */
@@ -410,7 +263,7 @@ html[data-site-theme="notary"] .field select {
   border-radius: 0;
   cursor: pointer;
   min-height: 42px;
-  padding: 9px 18px;
+  padding: 9px 20px;
   text-decoration: none;
   white-space: nowrap;
   transition: background 140ms ease, color 140ms ease, border-color 140ms ease, transform 100ms ease;
@@ -427,7 +280,7 @@ html[data-site-theme="notary"] .field select {
   color: var(--accent-ink);
 }
 .btn-ghost {
-  background: var(--surface-paper);
+  background: var(--surface);
   color: var(--text);
   border: 1px solid var(--line-strong);
 }
@@ -442,10 +295,10 @@ html[data-site-theme="notary"] .field select {
 .prose { max-width: 68ch; }
 .prose h2 {
   font-family: var(--serif);
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 600;
   letter-spacing: -0.015em;
-  margin: 36px 0 12px;
+  margin: 38px 0 12px;
   padding-top: 8px;
 }
 .prose h2:first-child { margin-top: 0; padding-top: 0; }
@@ -471,7 +324,7 @@ html[data-site-theme="notary"] .field select {
   font-variant-numeric: tabular-nums;
   background: var(--surface-paper);
   border: 1px solid var(--line);
-  border-top: var(--rule-top);
+  border-top: 2px solid var(--line-strong);
 }
 .prose th,
 .prose td {
@@ -493,9 +346,11 @@ html[data-site-theme="notary"] .field select {
 .prose tr:last-child td { border-bottom: 0; }
 .prose blockquote {
   margin: 22px 0;
-  padding: 18px 22px;
+  padding: 20px 24px;
   border: 1px solid var(--line);
-  border-top: var(--rule-top);
+  border-top: 2px solid var(--line-strong);
+  outline: 1px solid var(--line-inner);
+  outline-offset: -6px;
   background: var(--surface-paper);
   color: var(--text);
 }
@@ -508,23 +363,23 @@ html[data-site-theme="notary"] .field select {
 .prose code {
   font-family: var(--mono);
   font-size: 13px;
-  background: var(--surface);
+  background: var(--surface-band);
   padding: 1px 5px;
   border: 1px solid var(--line);
 }
 
-.article { padding-top: 40px; }
+.article { padding-top: 44px; }
 .article-title {
-  font-size: clamp(2.15rem, 3.5vw, 2.95rem);
+  font-size: clamp(2.2rem, 3.6vw, 3rem);
   font-weight: 600;
   letter-spacing: -0.025em;
-  line-height: 1.1;
+  line-height: 1.08;
   margin-bottom: 14px;
   max-width: 24ch;
 }
 .article-lede {
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.62;
   color: var(--muted);
   max-width: 64ch;
 }
@@ -539,15 +394,15 @@ html[data-site-theme="notary"] .field select {
 .article > .faq-section,
 .article > .related {
   border-top: 1px solid var(--line);
-  margin-top: 30px;
-  padding-top: 30px;
+  margin-top: 32px;
+  padding-top: 32px;
 }
 
 /* faq */
 .faq-section { max-width: 68ch; }
 .faq-section h2 {
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 600;
   margin-bottom: 16px;
 }
@@ -555,7 +410,7 @@ html[data-site-theme="notary"] .field select {
   border-bottom: 1px solid var(--line);
   padding: 15px 0;
 }
-.faq-item:first-of-type { border-top: 1px solid var(--line-strong); }
+.faq-item:first-of-type { border-top: 1.5px solid var(--line-strong); }
 .faq-item summary {
   cursor: pointer;
   font-weight: 600;
@@ -604,7 +459,7 @@ html[data-site-theme="notary"] .field select {
   display: grid;
   gap: 0;
   max-width: 68ch;
-  border-top: 1px solid var(--line-strong);
+  border-top: 1.5px solid var(--line-strong);
 }
 .related-list li { margin: 0; border-bottom: 1px solid var(--line); }
 .related-list a {
@@ -631,11 +486,13 @@ html[data-site-theme="notary"] .field select {
 /* fillable sheets and copy boxes */
 .form-sheet {
   border: 1px solid var(--line);
-  border-top: var(--rule-top);
+  border-top: 2px solid var(--line-strong);
+  outline: 1px solid var(--line-inner);
+  outline-offset: -6px;
   border-radius: 0;
-  padding: 20px 22px;
+  padding: 22px 24px;
   background: var(--surface-paper);
-  margin: 0 0 20px;
+  margin: 0 0 22px;
 }
 .form-sheet table { width: 100%; border-collapse: collapse; margin: 0; border: 0; }
 .form-sheet th {
@@ -664,11 +521,13 @@ html[data-site-theme="notary"] .field select {
 
 .copy-box {
   border: 1px solid var(--line);
-  border-top: var(--rule-top);
+  border-top: 2px solid var(--line-strong);
+  outline: 1px solid var(--line-inner);
+  outline-offset: -6px;
   border-radius: 0;
   background: var(--surface-paper);
-  padding: 18px 22px;
-  margin: 0 0 20px;
+  padding: 20px 24px;
+  margin: 0 0 22px;
   font-size: 14px;
 }
 .copy-box p { margin: 0 0 8px; }
@@ -685,12 +544,12 @@ html[data-site-theme="notary"] .field select {
 .style-section-head h2,
 .style-overview h2 {
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 600;
   margin: 0 0 8px;
 }
 .style-section-head p {
-  margin: 0 0 20px;
+  margin: 0 0 22px;
   color: var(--muted);
   font-size: 15px;
   max-width: 64ch;
@@ -703,7 +562,7 @@ html[data-site-theme="notary"] .field select {
 .style-card {
   display: flex;
   flex-direction: column;
-  background: var(--surface-paper);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-top: 2px solid var(--line-strong);
   border-radius: 0;
@@ -745,7 +604,7 @@ a.style-card:hover .style-card-name { color: var(--accent); }
 }
 .style-card-more a { color: var(--accent); text-decoration: none; }
 .style-card-more a:hover { text-decoration: underline; }
-.style-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.style-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 
 .mini-receipt {
   display: flex;
@@ -753,9 +612,9 @@ a.style-card:hover .style-card-name { color: var(--accent); }
   gap: 7px;
   width: 100%;
   margin: 0 auto 12px;
-  height: 122px;
+  height: 124px;
   padding: 12px;
-  background: #F4F2EC;
+  background: var(--surface-paper);
   box-sizing: border-box;
   overflow: hidden;
   position: relative;
@@ -847,9 +706,9 @@ a.style-card:hover .style-card-name { color: var(--accent); }
 
 /* footer */
 .site-foot {
-  background: var(--surface);
-  border-top: 2px solid var(--line-strong);
-  padding: 36px 0 40px;
+  background: var(--surface-band);
+  border-top: 3px double var(--line-strong);
+  padding: 38px 0 42px;
   font-size: 13.5px;
   color: var(--muted);
 }
@@ -861,7 +720,7 @@ a.style-card:hover .style-card-name { color: var(--accent); }
 .foot-about { padding-right: 16px; }
 .foot-brand {
   font-family: var(--serif);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--text);
   margin: 0 0 8px;
@@ -907,7 +766,7 @@ a.style-card:hover .style-card-name { color: var(--accent); }
 @media print {
   @page { margin: 14mm; }
   body { background: #FFFFFF; color: #141414; font-size: 12px; }
-  .theme-bar, .site-head, .site-foot, .skip, .gen-form, .gen-actions, .gen-hint, .related, .faq-section, .style-section, .style-overview, .style-picker, .currency-picker, .currency-menu, .date-toggle, .date-calendar { display: none !important; }
+  .site-head, .site-foot, .skip, .gen-form, .gen-actions, .gen-hint, .related, .faq-section, .style-section, .style-overview, .style-picker, .currency-picker, .currency-menu, .date-toggle, .date-calendar { display: none !important; }
   .wrap { max-width: none; padding: 0; }
   main > .wrap, main > .hero + .wrap, main > .wrap + .wrap { border-top: 0; padding: 0; }
   body:has(#receipt-paper) .hero-title,
@@ -945,7 +804,7 @@ a.style-card:hover .style-card-name { color: var(--accent); }
 
 @media (max-width: 600px) {
   .wrap { padding-inline: 18px; }
-  .hero { padding: 26px 0 30px; }
+  .hero { padding: 28px 0 32px; }
   main > .wrap { padding-block: 28px; }
   .field-row { grid-template-columns: 1fr; gap: 0; }
   .btn { flex: 1 1 auto; }
