@@ -304,7 +304,11 @@ function showDateError(show) {
   }
 }
 function syncDateDisplay(iso) {
-  if (dateText) dateText.value = displayFromISO(iso);
+  var display = displayFromISO(iso);
+  if (dateText) {
+    dateText.value = display;
+    dateText.setAttribute("value", display);
+  }
   showDateError(false);
   var dt = parseISODateValue(iso);
   if (dt) {
@@ -393,9 +397,9 @@ function closeDatePop(focusToggle) {
 function selectCalendarDate(iso) {
   if (!iso) return;
   if (el.date) el.date.value = iso;
+  closeDatePop(true);
   syncDateDisplay(iso);
   render();
-  closeDatePop(true);
 }
 function commitDateText() {
   if (!dateText) return;
