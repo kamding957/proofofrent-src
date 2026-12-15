@@ -561,6 +561,7 @@ if (el.date && !el.date.value) el.date.value = todayISO();
 if (el.period && !el.period.value) el.period.value = currentPeriod();
 if (el.no && !el.no.value) el.no.value = makeReceiptNo();
 restore();
+if (el.date && !parseISODateValue(el.date.value)) el.date.value = todayISO();
 updateCurrencyUI(el.currency ? el.currency.value : "USD");
 updateMethodUI(el.method ? el.method.value : "Bank transfer");
 syncDateDisplay(el.date ? el.date.value : todayISO());
