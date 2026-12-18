@@ -24,7 +24,7 @@
       },
       {
         "href": "/rent-receipt-template",
-        "label": "Rent receipt template — compare all five styles"
+        "label": "Rent receipt template — free PDF, Word and printable formats"
       },
       {
         "href": "/landlord-rent-receipt",
@@ -56,12 +56,12 @@
   },
   "game_id": "",
   "status": "ready",
-  "published_at": 0,
+  "published_at": 1797331835098,
   "created_at": 1797331332176,
-  "updated_at": 1797331332176,
+  "updated_at": 1797578105397,
   "noindex": false,
   "tool": "receipt",
-  "content_updated_at": 1797331332176
+  "content_updated_at": 1797578105397
 }
 ---
 If you collect rent in cash, the receipt is the only record of the payment. A rent receipt template for cash payment should make the cash amount, the period it covers and who received the money obvious at a glance, with a space for a signature before the tenant leaves. This page opens the generator in a print-ready style and sets you up to record cash rent properly — fill in the form, choose **Cash** as the payment method, then print or save the receipt as a PDF.
@@ -109,6 +109,6 @@ A security deposit is not rent. If a tenant hands over rent and a deposit in one
 
 A handwritten receipt is usually accepted as proof of payment as long as it clearly identifies both people, the property, the amount, the rent period and the date, and is signed by the person who took the money. A printed receipt from this template is easier to read, includes a receipt number and a dedicated payment-method line, and gives both sides the same document. This is general information, not legal advice — receipt requirements vary by state and country, so check what applies where you live.
 
-The [printable rent receipt](/printable-rent-receipt) page uses a layout with a dashed cut line and wide margins for Letter or A4 printing, and the [rent receipt generator with no sign-up](/rent-receipt-generator-no-sign-up) explains how the tool works without an account. To compare the five layouts, open the [rent receipt template overview](/rent-receipt-template); the main [rent receipt generator](/) opens the same form if you want to switch styles.
+The [printable rent receipt](/printable-rent-receipt) page uses a layout with a dashed cut line and wide margins for Letter or A4 printing, and the [rent receipt generator with no sign-up](/rent-receipt-generator-no-sign-up) explains how the tool works without an account. To compare the five layouts, open the [rent receipt template](/rent-receipt-template); the main [rent receipt generator](/) opens the same form if you want to switch styles.
 
 ## Frequently asked questions

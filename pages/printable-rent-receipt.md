@@ -20,7 +20,7 @@
     "related_links": [
       {
         "href": "/rent-receipt-template",
-        "label": "Rent receipt template — compare all five styles"
+        "label": "Rent receipt template — free PDF, Word and printable formats"
       },
       {
         "href": "/landlord-rent-receipt",
@@ -52,12 +52,12 @@
   },
   "game_id": "",
   "status": "ready",
-  "published_at": 0,
+  "published_at": 1797321384385,
   "created_at": 1797265374645,
-  "updated_at": 1797265374645,
+  "updated_at": 1797578084018,
   "noindex": false,
   "tool": "receipt",
-  "content_updated_at": 1797265374645
+  "content_updated_at": 1797578084018
 }
 ---
 A printable rent receipt is only useful if it comes out of the printer cleanly. This page opens the generator in the Printable style automatically: a dashed cut line frames the receipt, the layout leaves wide margins on every side, and the type is sized so it stays inside the printable area of a standard Letter or A4 sheet. Type your details into the form and the preview updates as you go; press **Print / save as PDF** when the receipt is ready.
@@ -79,7 +79,7 @@ Print at **100% (Actual size)** in your browser's print dialog. If you choose "F
 People use three phrases for nearly the same document, and it helps to know which one fits the job in front of you:
 
 1. **Printable rent receipt** — a completed receipt laid out for paper. Use it when a payment has already been made and you want a clean copy to hand over, sign and file. That is what the generator on this page produces.
-2. **Blank rent receipt** — an empty form printed ahead of time and filled in by hand. If you keep a receipt book or collect rent in person, print a blank copy and write the details at the door. Clear the fields in the generator before printing, or use the blank text template on the [rent receipt template page](/rent-receipt-template). The generator shows dashes for empty values, which makes it obvious the sheet is not a completed receipt.
+2. **Blank rent receipt** — an empty form printed ahead of time and filled in by hand. If you keep a receipt book or collect rent in person, print a blank copy and write the details at the door. Clear the fields in the generator before printing, or use the blank text template on the [rent receipt template](/rent-receipt-template). The generator shows dashes for empty values, which makes it obvious the sheet is not a completed receipt.
 3. **Simple rent receipt** — a receipt with only the essential lines: who paid, who received the money, the property, the period, the amount and a signature. If you want the least possible fuss, switch this page to the **Classic** style, which is the simplest black-and-white layout in the generator.
 
 All three are records of a real payment. None of them needs a logo, an account number or a template from a stationery shop. What matters is that the finished page identifies both parties, the property, the rent period, the amount, the date received and the person who received the money.
@@ -111,4 +111,4 @@ If your printer has a large unprintable border and the dashed cut line is clippe
 
 Check the spelling of both names, the unit number, the amount and the rent period against the payment itself. Sign the receipt by hand on the signature line after printing — a printed name is not a signature. If the payment was cash, make sure the date and amount are on the paper before the person leaves. Keep one copy for your records and give the other to the payer. A folder of PDFs named by month and property is enough for most landlords; keep receipts at least as long as you keep tax records.
 
-Need a different look or a printable form for a landlord's file? Compare all five layouts on the [rent receipt template overview](/rent-receipt-template), or open the [rent receipt generator](/) to switch styles.
+Need a different look or a printable form for a landlord's file? Compare all five layouts on the [rent receipt template](/rent-receipt-template), or open the [rent receipt generator](/) to switch styles.

@@ -20,7 +20,7 @@
     "related_links": [
       {
         "href": "/rent-receipt-template",
-        "label": "Rent receipt template — compare all five styles"
+        "label": "Rent receipt template — free PDF, Word and printable formats"
       },
       {
         "href": "/printable-rent-receipt",
@@ -52,12 +52,12 @@
   },
   "game_id": "",
   "status": "ready",
-  "published_at": 0,
+  "published_at": 1797321384385,
   "created_at": 1797265377618,
-  "updated_at": 1797265377618,
+  "updated_at": 1797578092548,
   "noindex": false,
   "tool": "receipt",
-  "content_updated_at": 1797265377618
+  "content_updated_at": 1797578092548
 }
 ---
 A landlord rent receipt does more than say "rent received". It creates a dated record of who paid, for which property, for which period and by what method — the facts that matter when a tenant asks for proof of payment, when you prepare your tax return, or when a disagreement starts months later. This page opens the generator in the Landlord style: boxed fields, a clear copy banner and a dedicated signature area, all filled from the same form.
@@ -109,4 +109,4 @@ The generator saves your entries in this browser only, so next month's receipt s
 
 A security deposit is not rent. If you receive rent and a deposit in the same transfer, print separate receipts or state clearly in the note how the total is split. For a partial payment, fill in the **Remaining balance** field before printing. A receipt that shows a partial amount without a balance can look like the rent was paid in full.
 
-If you need a printable sheet with cut lines and A4/Letter margins instead of the boxed landlord copy, use the [printable rent receipt](/printable-rent-receipt) page. To compare every style in one place, open the [rent receipt template overview](/rent-receipt-template). The main [rent receipt generator](/) has the same form and a style switcher if you want to change layout after typing.
+If you need a printable sheet with cut lines and A4/Letter margins instead of the boxed landlord copy, use the [printable rent receipt](/printable-rent-receipt) page. To compare every style in one place, open the [rent receipt template](/rent-receipt-template). The main [rent receipt generator](/) has the same form and a style switcher if you want to change layout after typing.

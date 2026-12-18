@@ -24,7 +24,7 @@
       },
       {
         "href": "/rent-receipt-template",
-        "label": "Rent receipt template — compare all five styles"
+        "label": "Rent receipt template — free PDF, Word and printable formats"
       },
       {
         "href": "/printable-rent-receipt",
@@ -56,12 +56,12 @@
   },
   "game_id": "",
   "status": "ready",
-  "published_at": 0,
+  "published_at": 1797331835098,
   "created_at": 1797331325889,
-  "updated_at": 1797331325889,
+  "updated_at": 1797578100386,
   "noindex": false,
   "tool": "receipt",
-  "content_updated_at": 1797331325889
+  "content_updated_at": 1797578100386
 }
 ---
 A rent receipt generator with no sign-up should let you finish the job in the time it takes to fill in a form — not spend ten minutes creating an account. This page opens a free receipt generator that works without registration, without a login and without a watermark. Type the landlord, tenant, property, amount and period into the form, choose one of five styles and print or save the receipt as a PDF.
@@ -120,6 +120,6 @@ Use the **Copy as text** button if you need the receipt content in a message or 
 
 A printed receipt with a handwritten signature is the most useful version to hand to the person who paid. Saving a PDF copy as well gives you a backup that can be emailed, attached to a tenancy file or printed again if the paper copy is lost. Because you can make as many copies as you like without an account, naming the PDF by month and property is an easy habit: for example `rent-receipt-2026-12-1420-maple.pdf`.
 
-If you need a version for a specific situation, the [cash rent receipt template for cash payment](/cash-rent-receipt-template) explains how to record cash rent clearly, and the [rent receipt template overview](/rent-receipt-template) compares all five styles in one place. The [main rent receipt generator](/) has the same tool and style switcher.
+If you need a version for a specific situation, the [cash rent receipt template for cash payment](/cash-rent-receipt-template) explains how to record cash rent clearly, and the [rent receipt template](/rent-receipt-template) compares all five styles in one place. The [main rent receipt generator](/) has the same tool and style switcher.
 
 ## Frequently asked questions

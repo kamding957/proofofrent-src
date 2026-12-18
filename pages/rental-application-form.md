@@ -38,10 +38,10 @@
   "status": "ready",
   "published_at": 1797254964670,
   "created_at": 1797253445926,
-  "updated_at": 1797253528540,
+  "updated_at": 1797578110359,
   "noindex": false,
   "tool": "",
-  "content_updated_at": 1797253445926
+  "content_updated_at": 1797578110359
 }
 ---
 A rental application form collects the handful of facts a landlord needs to decide whether to hand over the keys: who you are, what you earn, where you have rented before and who will vouch for you. Most applications in the US also authorise a background and credit check.
@@ -88,4 +88,4 @@ This page is not legal advice, and local rules genuinely differ. If you rent out
 2. Call the previous landlord and the employer. Confirm dates and amounts, nothing more.
 3. Compare the numbers against your written standard, not against your impression of the person.
 4. Tell the applicant the outcome in writing, and keep a copy of what you sent.
-5. Take the deposit and first month only through a documented method, and issue a receipt for it — a [rent receipt](/receipt-generator) works for the deposit, and the [rent receipt generator](/rent-receipt-template) covers monthly rent.
+5. Take the deposit and first month only through a documented method, and issue a receipt for it — a [rent receipt](/receipt-generator) works for the deposit, and the [rent receipt template](/rent-receipt-template) covers monthly rent.
