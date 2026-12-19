@@ -1,5 +1,11 @@
 var $ = function (sel) { return root.querySelector(sel); };
 
+function trackEvent(name, props) {
+  try {
+    if (window.pvuv) window.pvuv("event", name, props || {});
+  } catch (e) {}
+}
+
 var STORE_KEY = "por-receipt-v1";
 var SYMBOL = { USD: "$", GBP: "\u00a3", EUR: "\u20ac", CAD: "CA$", AUD: "A$" };
 var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -572,6 +578,7 @@ form.addEventListener("submit", function (e) { e.preventDefault(); });
 
 var reset = $("#reset-receipt");
 if (reset) reset.addEventListener("click", function () {
+  trackEvent("receipt_reset");
   Object.keys(el).forEach(function (k) {
     if (el[k] && el[k].tagName === "INPUT" && el[k].type === "text") el[k].value = "";
   });
@@ -584,7 +591,11 @@ if (reset) reset.addEventListener("click", function () {
 });
 
 var printBtn = $("#print-receipt");
-if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+if (printBtn) printBtn.addEventListener("click", function () {
+  trackEvent("receipt_print");
+  window.print();
+});
+window.addEventListener("afterprint", function () { trackEvent("receipt_afterprint"); });
 
 var copyBtn = $("#copy-receipt");
 if (copyBtn) copyBtn.addEventListener("click", function () {
@@ -601,14 +612,17 @@ if (copyBtn) copyBtn.addEventListener("click", function () {
     el.note && el.note.value.trim() ? "Note: " + el.note.value.trim() : ""
   ].filter(Boolean).join("\n");
   var done = function () {
+    trackEvent("receipt_copy");
     var old = copyBtn.textContent;
     copyBtn.textContent = "Copied";
     setTimeout(function () { copyBtn.textContent = old; }, 1600);
   };
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(lines).then(done, function () { window.prompt("Copy this receipt", lines); });
+    navigator.clipboard.writeText(lines).then(done, function () {
+      if (window.prompt("Copy this receipt", lines) !== null) trackEvent("receipt_copy");
+    });
   } else {
-    window.prompt("Copy this receipt", lines);
+    if (window.prompt("Copy this receipt", lines) !== null) trackEvent("receipt_copy");
   }
 });
 
